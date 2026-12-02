@@ -53,6 +53,18 @@
         "Rwenzori / Kasese (südlich, 2 Std.): Ausgangspunkt für Bergsteiger. Von Kasese zum Nyakalengija-Gate sind es weitere 1-2 Stunden.",
         "Kampala (östlich, 5-6 Std.): Direkte Rückfahrt über Mubende oder über Mbarara, mit der Möglichkeit, Lake Mburo National Park einzuschließen."
       ]
+    },
+    {
+      "id": "anreise-von-kampala-nach-fort-portal-via-mubende",
+      "title": "Anreise von Kampala nach Fort Portal via Mubende",
+      "content": [
+        "Die Strecke Kampala–Fort Portal über Mubende ist 300 km lang und dauert 5-6 Stunden – mit Auto, Bus oder als Kombination aus Flug und kurzer Weiterfahrt.",
+        "Von Kampala nach Fort Portal führt die asphaltierte Nationalstraße über Mubende: 300 km Distanz, 5-6 Stunden Fahrzeit. Die meisten Reisenden brechen frühmorgens auf und kommen mittags an – Zeit für einen ersten Kraterseen-Ausflug am Nachmittag.",
+        "• Eigenes Fahrzeug oder privates Taxi: 5-6 Stunden, flexibelste Option mit Zwischenstopps nach Wunsch.",
+        "• Langstrecken-Bus: rund 35.000 UGX (etwa 9 USD, Stand 2026). Busse fahren zu festen Zeiten mit reservierten Sitzplätzen und bieten mehr Komfort als Sammeltaxis (Matatus). Details zu Anbietern und Abfahrtsorten findest du in der Übersicht zum Transport in Uganda.",
+        "• Flug + Weiterfahrt: Aerolink fliegt von Entebbe nach Kasese (45 Minuten), von dort sind es noch etwa 1 Stunde Fahrt nach Fort Portal – ideal für Reisende mit knappem Zeitbudget.",
+        "Die Rückfahrt von Fort Portal nach Kampala dauert ebenfalls 5-6 Stunden, entweder auf direktem Weg über Mubende oder über Mbarara. Die Route via Mbarara ist etwas länger, erlaubt aber einen Zwischenstopp in Lake Mburo National Park – eine gute Option für Reisende, die auf dem Rückweg noch einen weiteren Park einbauen möchten. Mehr zu beiden Regionen in den Übersichten zu Fort Portal und Kampala sowie in der Regionen-Übersicht Ugandas."
+      ]
     }
   ],
   "faqs": [
@@ -79,6 +91,22 @@
     {
       "q": "Gibt es Geldautomaten in Fort Portal?",
       "a": "Ja, mehrere Banken wie Stanbic und Centenary Bank im Stadtzentrum. Fort Portal ist der letzte verlässliche ATM-Standort vor Semuliki und den Rwenzoris."
+    },
+    {
+      "q": "Was ist das Besondere an Fort Portal?",
+      "a": "Fort Portal ist eine gepflegte Kleinstadt mit guter Infrastruktur, liegt auf 1.540 Metern mit angenehmem Klima und ist umgeben von fünf bedeutenden Naturzielen in unter zwei Stunden Fahrzeit."
+    },
+    {
+      "q": "Was ist der Tooro-Königspalast?",
+      "a": "Der Karuziika Palace ist die Residenz von König Oyo Nyimba Kabamba Iguru Rukidi IV., der 1995 im Alter von drei Jahren inthronisiert wurde. Besuche sind nach Voranmeldung möglich."
+    },
+    {
+      "q": "Wie kommt man am besten von Kampala nach Fort Portal?",
+      "a": "Die direkte Route über Mubende ist mit Auto, Taxi oder Bus in 5-6 Stunden zu schaffen (300 km). Wer wenig Zeit hat, fliegt mit Aerolink von Entebbe nach Kasese und fährt von dort noch etwa 1 Stunde weiter."
+    },
+    {
+      "q": "Lohnt sich die Rückroute über Mbarara?",
+      "a": "Die Route über Mbarara dauert etwas länger als die direkte Strecke über Mubende, ermöglicht aber einen Zwischenstopp in Lake Mburo National Park auf dem Rückweg nach Kampala."
     }
   ],
   "quellen": [
@@ -93,11 +121,12 @@
     "Uganda Wildlife Authority - UWA",
     "Best Time To Go Gorilla Trekking in Africa - Primate Safaris Travels",
     "Best Time for Gorilla Trekking in Uganda (2026 Guide)",
-    "Gorilla Trekking in Uganda & Rwanda,Tour Costs, Gorilla Safaris Africa 2026"
+    "Gorilla Trekking in Uganda & Rwanda,Tour Costs, Gorilla Safaris Africa 2026",
+    "Fort Portal: Dein Reisefuehrer fuer den perfekten Aufenthalt"
   ],
   "hopeplatform": {
-    "draft_id": "814a8e0e-53b0-41f0-b170-fbeea8cefc8b",
+    "draft_id": "cf8540a5-7d4d-482c-84ad-7fc2925ef45e",
     "erzeugt_am": "2026-10-15",
-    "zuletzt": "2026-10-15"
+    "zuletzt": "2026-12-02"
   }
 }
