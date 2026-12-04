@@ -217,6 +217,33 @@
         "Flusspferde sind die bekanntesten großen Säugetiere, die die Ufer und flachen Gewässer des Viktoriasees bewohnen.",
         "Flusspferde gehören zu den größten Säugetieren im und am Viktoriasee und sind an vielen Uferabschnitten und in Flussmündungen anzutreffen. Sie verbringen den Tag größtenteils im Wasser und kommen nachts zur Nahrungssuche an Land."
       ]
+    },
+    {
+      "id": "der-nilbarsch-im-viktoriasee-einfuehrung-und-oekologische-fo",
+      "title": "Der Nilbarsch im Viktoriasee: Einführung und ökologische Folgen",
+      "content": [
+        "Seit der letzten Eiszeit waren Nilbarsche im Viktoriasee ausgestorben, nachdem der See ausgetrocknet war. In den 1950er Jahren setzten englische Kolonialherren Nilbarsche und Tilapia aus niedriger liegenden Seen wieder im Viktoriasee aus, um die kommerzielle Fischerei anzukurbeln.",
+        "Der Nilbarsch ist ein Raubfisch und hatte im Viktoriasee keine natürlichen Fressfeinde. Anders als die vornehmlich pflanzenfressende Tilapia geriet dadurch die außergewöhnlich artenreiche Population endemischer Buntbarscharten unter erheblichen Druck: Hunderte dieser nur im Viktoriasee vorkommenden Arten wurden durch Konkurrenz und direkte Prädation des Nilbarsches ausgerottet oder massiv dezimiert. Viele dieser Buntbarscharten waren wegen ihres Farbenreichtums auch als Aquarienfische beliebt.",
+        "Zum aktuellen Zustand der Buntbarsch- und Nilbarschbestände liegen keine verlässlichen neueren Daten vor, weshalb an dieser Stelle auf konkrete Zahlen zum heutigen Bestand verzichtet wird."
+      ]
+    },
+    {
+      "id": "wirtschaftliche-bedeutung-fischerei-export-und-ernaehrung",
+      "title": "Wirtschaftliche Bedeutung: Fischerei, Export und Ernährung",
+      "content": [
+        "Die Nilbarsch-Fischerei wuchs erst in den 1990er Jahren zu einer bedeutenden Industrie heran und ist heute zentral für Einkommen, Ernährung und die Verringerung von Armut an den Küsten des Viktoriasees.",
+        "Obwohl der Nilbarsch bereits in den 1950er Jahren ausgesetzt wurde, entwickelte sich die kommerzielle Nilbarsch-Fischerei am Viktoriasee erst in den 1990er Jahren zu ihrer heutigen Größenordnung. Der Export des Fischs ernährt heute Millionen Menschen an den Küsten des Sees und gibt Männern und Frauen in der Fischerei Arbeit und Einkommen.",
+        "Nilbarsch ist direkt und indirekt wichtig für die Verminderung von Mangelernährung und Armut in der Region am Viktoriasee. Um die sozialen Rechte der Kleinfischer zu stärken, zertifiziert die Organisation Naturland etwa Nilbarsch-Fischerei im tansanischen Bukoba am Viktoriasee für nachhaltigeren Fang."
+      ]
+    },
+    {
+      "id": "nilbarsch-auf-dem-teller-mpuuta-in-der-ugandischen-kueche",
+      "title": "Nilbarsch auf dem Teller: Mpuuta in der ugandischen Küche",
+      "content": [
+        "Nilbarsch, in Uganda Mpuuta genannt, wird ebenso wie Tilapia (Engege) aus dem Viktoriasee gebraten, geräuchert oder gedämpft und gehört vor allem in Seenregionen zur ugandischen Alltagsküche.",
+        "Fisch spielt in der ugandischen Küche eine wichtige Rolle, besonders in den Regionen rund um den Viktoriasee und andere Gewässer. Nilbarsch, auf Luganda Mpuuta genannt, und Tilapia (Engege) werden dabei auf verschiedene Weise zubereitet: gebraten, geräuchert oder gedämpft.",
+        "Wer als Reisender in Uganda, etwa in Entebbe oder Jinja am Viktoriasee, unterwegs ist, begegnet Mpuuta in lokalen Restaurants und an Garküchen entlang der Seen als festem Bestandteil der Alltagsküche."
+      ]
     }
   ],
   "faqs": [
@@ -323,6 +350,30 @@
     {
       "q": "Welche Gefahr geht von der Wasserhyazinthe am Viktoriasee aus?",
       "a": "Die aus Südamerika stammende Wasserhyazinthe breitet sich vor allem in der Murchison Bay bei Kampala aus, blockiert Hafeneinfahrten und Wasseraufbereitung und schafft Brutstätten für Malaria-Mücken."
+    },
+    {
+      "q": "Warum ist der Nilbarsch im Viktoriasee so umstritten?",
+      "a": "Der Nilbarsch wurde in den 1950er Jahren von englischen Kolonialherren aus niedriger liegenden Seen im Viktoriasee ausgesetzt, um die Fischerei zu fördern. Als Raubfisch ohne natürliche Fressfeinde im See führte er jedoch dazu, dass hunderte endemische Buntbarscharten durch Konkurrenz und Prädation ausgerottet oder massiv dezimiert wurden – ein ökologischer Preis, der dem wirtschaftlichen Nutzen der Fischerei gegenübersteht."
+    },
+    {
+      "q": "Kann man Nilbarsch in Uganda essen?",
+      "a": "Ja. Nilbarsch heißt in Uganda Mpuuta und wird, wie auch Tilapia (Engege), gebraten, geräuchert oder gedämpft zubereitet. Er ist besonders in den Regionen rund um den Viktoriasee ein gängiges und beliebtes Gericht."
+    },
+    {
+      "q": "Seit wann gibt es eine bedeutende Nilbarsch-Fischerei am Viktoriasee?",
+      "a": "Obwohl der Nilbarsch bereits in den 1950er Jahren eingeführt wurde, entwickelte sich die kommerzielle Fischerei erst in den 1990er Jahren zu einer Industrie mit großer wirtschaftlicher Bedeutung für die Anrainerstaaten."
+    },
+    {
+      "q": "Welche Rolle spielt der Nilbarsch für die Ernährung der Menschen am Viktoriasee?",
+      "a": "Der Export des Nilbarschs ernährt Millionen Menschen an den Küsten des Viktoriasees und gibt vielen Männern und Frauen Arbeit und Einkommen. Er trägt damit direkt und indirekt zur Verminderung von Mangelernährung und Armut in der Region bei."
+    },
+    {
+      "q": "Gibt es nachhaltig zertifizierten Nilbarsch aus dem Viktoriasee?",
+      "a": "Ja. Die Organisation Naturland zertifiziert beispielsweise Nilbarsch-Fischerei im tansanischen Bukoba am Viktoriasee und berücksichtigt dabei auch die sozialen Rechte der Kleinfischer."
+    },
+    {
+      "q": "Wie hat sich der Nilbarsch-Bestand im Viktoriasee aktuell entwickelt?",
+      "a": "Zum heutigen Bestandszustand von Nilbarsch und Buntbarscharten liegen keine verlässlichen aktuellen Daten vor. Bekannt und gut dokumentiert ist die historische Entwicklung seit der Einführung in den 1950er Jahren und dem Fischerei-Boom der 1990er Jahre."
     }
   ],
   "quellen": [
@@ -353,11 +404,13 @@
     "Statistical-Abstract-2019",
     "National-Status-of-the-Environment-Report-NSOER-2024",
     "Multi-Hazard-Risk-and-Vulnerability-Profile-August-2018",
-    "Chapter 7 FINAL Environmental Assets, Management and Climate Change Strategy"
+    "Chapter 7 FINAL Environmental Assets, Management and Climate Change Strategy",
+    "Fischfang im Viktoriasee: Darwins Alptraum zuende? | Brot für die Welt",
+    "The Lake Victoria Fisheries Organization Profile – Stop Illegal Fishing"
   ],
   "hopeplatform": {
-    "draft_id": "86b62f35-65bc-474f-ba57-919042ace5f5",
+    "draft_id": "ccbf5021-7330-456d-9ffe-ec7db4d1e481",
     "erzeugt_am": "2026-09-12",
-    "zuletzt": "2026-10-21"
+    "zuletzt": "2026-12-04"
   }
 }
