@@ -46,6 +46,39 @@
         "Kabale verfuegt ueber verschiedene Unterkuenfte unterschiedlicher Kategorien, die sich an Durchreisende und Trekking-Gaeste richten. Zu genauen Namen, Preisen und Ausstattungsmerkmalen einzelner Haeuser lassen sich an dieser Stelle keine belastbaren Angaben machen. Fuer eine ausfuehrliche Uebersicht zu Unterkunftsoptionen in Uganda insgesamt lohnt sich ein Blick in unseren allgemeinen Unterkunftsratgeber.",
         "Auch zur konkreten Anreise nach Kabale selbst -- etwa Busverbindungen ab Kampala -- liegen derzeit keine gesicherten aktuellen Angaben vor. Reisende planen die Strecke in der Regel im Rahmen einer organisierten Tour oder mit einem privaten Fahrer, der auch die Weiterfahrt zu den Gorilla-Parks uebernimmt."
       ]
+    },
+    {
+      "id": "strassenausbau-kabale-lake-bunyonyi-road",
+      "title": "Straßenausbau Kabale–Lake Bunyonyi Road",
+      "content": [
+        "Im Fourth National Development Plan (2025/26–2029/30) ist ein rund 8 Kilometer langer Ausbauabschnitt der Kabale–Lake Bunyonyi Road vorgesehen, veranschlagt mit einem Budget von 17,76 Milliarden UGX. Es handelt sich um ein laufendes Regierungsprojekt, dessen genauer Baufortschritt und Fertigstellungstermin derzeit nicht verlässlich einsehbar sind.",
+        "Für Reisende bedeutet das: Die Strecke kann je nach Bauabschnitt und Witterung unterschiedlich befahrbar sein. Es lohnt sich, den aktuellen Zustand vor der Anreise bei einem lokalen Fahrer oder Reiseveranstalter zu erfragen."
+      ]
+    },
+    {
+      "id": "wie-weit-ist-es-von-kabale-zum-lake-bunyonyi-wirklich",
+      "title": "Wie weit ist es von Kabale zum Lake Bunyonyi wirklich?",
+      "content": [
+        "Die Entfernung variiert je nach Zugangspunkt zwischen rund 10 und 25 Kilometern – unterschiedliche Angaben beschreiben unterschiedliche Routen, nicht widersprüchliche Fakten.",
+        "Zum Lake Bunyonyi gibt es mehrere Zugangspunkte, die von Kabale aus unterschiedlich weit entfernt liegen. Die am häufigsten genannte Entfernung für die Hauptstraßenroute zu einem zentralen Anlegepunkt liegt bei rund 25 Kilometern. Kürzere Angaben um 10 Kilometer beziehen sich meist auf den nächstgelegenen Aussichtspunkt oder Zugang am Stadtrand von Kabale, während Fahrzeitangaben von rund 45 Minuten den tatsächlichen Straßenzustand und mögliche Umwege einbeziehen.",
+        "Für die Reiseplanung heißt das: Wer zu einer bestimmten Lodge oder Anlegestelle am See möchte, sollte die konkrete Zielstrecke beim Unterkunftsanbieter oder Fahrer erfragen, statt sich allein auf eine pauschale Kilometerangabe zu verlassen."
+      ]
+    },
+    {
+      "id": "beste-reisezeit-fuer-lake-bunyonyi",
+      "title": "Beste Reisezeit für Lake Bunyonyi",
+      "content": [
+        "Die Trockenzeiten von Juni bis September und von Dezember bis Februar gelten als günstigste Reisezeit für Kabale und den Lake Bunyonyi.",
+        "Für Aktivitäten rund um den See – Kanufahren, Inselhüpfen, Wanderungen in der Umgebung – eignen sich die Trockenzeiten am besten, da Wege und Wasserzugänge dann leichter zugänglich sind und Regen seltener den Tagesablauf unterbricht. In der Hauptregenzeit kann der Zustand der Zufahrtsstraßen, einschließlich der im Ausbau befindlichen Kabale–Lake Bunyonyi Road, schwieriger sein."
+      ]
+    },
+    {
+      "id": "traditionelle-einbaeume-der-bakiga",
+      "title": "Traditionelle Einbäume der Bakiga",
+      "content": [
+        "Auf dem Lake Bunyonyi sind traditionell geschnitzte Einbäume der Bakiga im Einsatz, die auch heute noch für Fortbewegung und Fischerei genutzt werden.",
+        "Die Bakiga, die die Hügel rund um Kabale und den Lake Bunyonyi bewohnen, nutzen seit Generationen aus Baumstämmen geschnitzte Einbäume, um über den See zu gelangen. Neben modernen Kanus für Besucher sind diese traditionellen Boote bis heute auf dem Wasser zu sehen und prägen das Bild des Sees mit."
+      ]
     }
   ],
   "faqs": [
@@ -72,16 +105,43 @@
     {
       "q": "Gibt es in Kabale Geldautomaten?",
       "a": "Ja, mehrere Banken betreiben in Kabale Geldautomaten, darunter Stanbic Bank."
+    },
+    {
+      "q": "Wie weit ist es von Kabale zum Lake Bunyonyi?",
+      "a": "Je nach Zugangspunkt zwischen rund 10 und 25 Kilometern. Für den Hauptzugang auf der Straßenroute wird meist eine Entfernung von rund 25 Kilometern angegeben, kürzere Strecken beziehen sich auf nähere Zugangspunkte am Stadtrand von Kabale."
+    },
+    {
+      "q": "Ist Lake Bunyonyi sicher zum Schwimmen?",
+      "a": "Der See gilt als Bilharziose-frei und wird deshalb als einer der sichereren Süßwasserseen Ugandas zum Schwimmen eingestuft."
+    },
+    {
+      "q": "Wann ist die beste Reisezeit für den Lake Bunyonyi?",
+      "a": "Die Trockenzeiten von Juni bis September und von Dezember bis Februar gelten als günstigste Reisezeit, da Wege und Zufahrtsstraßen dann besser zugänglich sind."
+    },
+    {
+      "q": "Wird die Straße zum Lake Bunyonyi gerade ausgebaut?",
+      "a": "Ja, im Rahmen des Fourth National Development Plan (2025/26–2029/30) ist ein rund 8 Kilometer langer Ausbauabschnitt der Kabale–Lake Bunyonyi Road mit einem Budget von 17,76 Milliarden UGX vorgesehen. Es handelt sich um ein laufendes Regierungsprojekt ohne verlässlich bekannten Fertigstellungstermin."
+    },
+    {
+      "q": "Wie weit ist Kabale von Bwindi entfernt?",
+      "a": "Zum Rushaga-Sektor 2-3 Stunden, zum Nkuringo-Sektor 2 Stunden, zum Buhoma-Sektor 3-4 Stunden (rund 120 Kilometer). Die Straßen sind teilweise unbefestigt."
+    },
+    {
+      "q": "Kann man traditionelle Boote auf dem Lake Bunyonyi erleben?",
+      "a": "Ja, die Bakiga nutzen traditionell geschnitzte Einbäume, die bis heute neben modernen Kanus auf dem See eingesetzt werden."
     }
   ],
   "quellen": [
     "Von Kabale nach Bwindi Impenetrable National Park: Alle Transportoptionen",
     "Von Kigali nach Kampala: Busreise, Grenzuebergang und praktische Tipps 2026",
-    "Reiseplanung Uganda"
+    "Reiseplanung Uganda",
+    "Kabale (doc kd ru 1784582730348 dzih)",
+    "Lake Bunyonyi -- Die Schweiz Afrikas (doc kd ru 1784582730402 r8lo)",
+    "Fourth-National-Development-Plan-NDPIV Teil04"
   ],
   "hopeplatform": {
-    "draft_id": "a9de94cb-c41c-4019-8ad1-49c7064e4d37",
+    "draft_id": "21c409a3-09f6-4665-ad19-ca6620be9480",
     "erzeugt_am": "2026-08-24",
-    "zuletzt": "2026-08-24"
+    "zuletzt": "2026-12-05"
   }
 }
