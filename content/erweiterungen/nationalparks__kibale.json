@@ -1,0 +1,77 @@
+{
+  "slug": "/nationalparks/kibale",
+  "sections": [
+    {
+      "id": "kibale-national-park-im-ueberblick-lage-groesse-und-anreise",
+      "title": "Kibale National Park im Überblick: Lage, Größe und Anreise",
+      "content": [
+        "Der Kibale National Park liegt im Kabarole District in Westuganda, nahe der Stadt Fort Portal. Von Kampala aus beträgt die Entfernung etwa 320 Kilometer. Die Fahrt zum Kanyanchu-Trailhead, dem zentralen Ausgangspunkt für Schimpansen-Trekking, dauert ab Fort Portal rund 30 Minuten.",
+        "Zur Parkgröße finden sich in verschiedenen Quellen unterschiedliche Angaben: 321 Quadratkilometer nennt eine Quelle, 766 Quadratkilometer eine andere, 795 Quadratkilometer eine dritte. Die Zahlen schwanken also deutlich je nach Quelle. Als am häufigsten belegte Angabe aus der spezialisierten Kibale-Quelle gilt eine Fläche von rund 766 Quadratkilometern – wer die exakte Fläche für Planungszwecke benötigt, sollte sich zusätzlich direkt bei der Uganda Wildlife Authority informieren.",
+        "Im Süden grenzt Kibale an den Queen Elizabeth National Park, wodurch ein ökologischer Korridor für wandernde Tierarten entsteht. Reisende, die Fort Portal als Ausgangspunkt nutzen, finden weiterführende Informationen im Fort-Portal-Reiseführer."
+      ]
+    },
+    {
+      "id": "tierwelt-13-primatenarten-und-der-rote-colobusaffe",
+      "title": "Tierwelt: 13 Primatenarten und der Rote Colobusaffe",
+      "content": [
+        "Kibale beherbergt 13 tagaktive Primatenarten, über 1.500 Schimpansen und große Gruppen des Roten Colobusaffen.",
+        "Kibale gilt wegen seiner hohen Primatendichte als besonders artenreich: 13 tagaktive Primatenarten leben hier, darunter über 1.500 Schimpansen, verteilt auf mehrere Gemeinschaften. Auffällig ist der Rote Colobusaffe, der in Kibale in Gruppen von bis zu 500 Tieren auftreten kann – eine der größten bekannten Gruppengrößen dieser Art.",
+        "Wer sich speziell für die Vogel- und Primatenwelt rund um den Park interessiert, findet ergänzende Beobachtungstipps im Beitrag zur Vogelbeobachtung bei Kibale und Bigodi."
+      ]
+    },
+    {
+      "id": "schimpansen-trekking-ablauf-gruppengroesse-und-alternativen",
+      "title": "Schimpansen-Trekking: Ablauf, Gruppengröße und Alternativen",
+      "content": [
+        "Beim regulären Schimpansen-Trekking in Kibale sind Gruppen auf sechs Personen begrenzt, die Wanderung dauert zwischen 30 Minuten und drei Stunden.",
+        "Das klassische Schimpansen-Trekking in Kibale findet in kleinen Gruppen von maximal sechs Personen statt. Je nachdem, wie schnell die Tiere gefunden werden, dauert die Wanderung zwischen 30 Minuten und drei Stunden. Kibale zählt neben dem Budongo Forest zu den auf Schimpansen-Trekking spezialisierten Destinationen Ugandas.",
+        "Wer ein intensiveres Erlebnis sucht, kann statt des regulären Trekkings die ganztägige Habituierung wählen – mehr dazu auf der Seite zum Chimp Habituation Experience (CHEX). Als Alternative zum Trekking in Kibale bietet sich auch die Kyambura Gorge im Queen Elizabeth National Park an; ein ausführlicher Vergleich findet sich unter Kyambura Gorge oder Kibale Forest."
+      ]
+    },
+    {
+      "id": "unterkunft-am-kibale-national-park",
+      "title": "Unterkunft am Kibale National Park",
+      "content": [
+        "Direkt in der Kanyanchu-Zone bieten die UWA-Bandas der Uganda Wildlife Authority günstigere Übernachtungsmöglichkeiten.",
+        "Für Reisende mit kleinerem Budget bieten die UWA-Bandas der Uganda Wildlife Authority direkt in der Kanyanchu-Zone am Park eine günstigere Übernachtungsmöglichkeit. Sie liegen in unmittelbarer Nähe zum Ausgangspunkt der Schimpansen-Trekkings, was frühe Startzeiten erleichtert."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wie groß ist der Kibale National Park?",
+      "a": "Die Angaben zur Parkgröße schwanken je nach Quelle: 321 Quadratkilometer nennt eine Quelle, 766 Quadratkilometer eine spezialisierte Kibale-Quelle, 795 Quadratkilometer eine weitere Nationalparks-Übersicht. Als am häufigsten belegte Angabe gilt derzeit rund 766 Quadratkilometer – für exakte Planungszwecke empfiehlt sich zusätzlich eine Nachfrage bei der Uganda Wildlife Authority."
+    },
+    {
+      "q": "Wie lange dauert die Anreise von Kampala nach Kibale?",
+      "a": "Die Strecke von Kampala nach Kibale beträgt etwa 320 Kilometer. Die Route führt in der Regel über Fort Portal; von dort bis zum Kanyanchu-Trailhead sind es noch rund 30 Minuten Fahrzeit."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Schimpansen-Trekking und CHEX-Habituierung in Kibale?",
+      "a": "Beim regulären Trekking sind Gruppen auf sechs Personen begrenzt, die eigentliche Wanderung dauert zwischen 30 Minuten und drei Stunden. Das Chimp Habituation Experience (CHEX) ist ein ganztägiges, intensiveres Erlebnis mit einer Schimpansengruppe, die gerade an menschliche Besucher gewöhnt wird. Details dazu finden sich auf der CHEX-Seite."
+    },
+    {
+      "q": "Welche Primatenarten leben im Kibale National Park?",
+      "a": "Im Park leben 13 tagaktive Primatenarten, darunter über 1.500 Schimpansen sowie der Rote Colobusaffe, der in Gruppen von bis zu 500 Tieren auftreten kann."
+    },
+    {
+      "q": "Gibt es Unterkünfte direkt im Park?",
+      "a": "Ja, die UWA-Bandas der Uganda Wildlife Authority liegen direkt in der Kanyanchu-Zone am Park und bieten eine günstigere Alternative zu den umliegenden Lodges."
+    },
+    {
+      "q": "Lässt sich Kibale mit anderen Parks kombinieren?",
+      "a": "Kibale grenzt im Süden an den Queen Elizabeth National Park, wodurch sich beide Parks gut miteinander verbinden lassen."
+    }
+  ],
+  "quellen": [
+    "Kibale National Park -- Schimpansen-Trekking und Primatenparadies in Westuganda",
+    "Ugandas 10 Nationalparks: Uebersicht, Highlights und Tipps",
+    "Uganda oder Tansania?",
+    "14 Tage Uganda Grand Tour"
+  ],
+  "hopeplatform": {
+    "draft_id": "9bff3d41-7c6c-48df-b5ab-492b85aad036",
+    "erzeugt_am": "2026-12-05",
+    "zuletzt": "2026-12-05"
+  }
+}
