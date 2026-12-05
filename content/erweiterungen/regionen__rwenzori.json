@@ -1,0 +1,72 @@
+{
+  "slug": "/regionen/rwenzori",
+  "sections": [
+    {
+      "id": "ueberblick-was-macht-den-rwenzori-mountains-national-park-be",
+      "title": "Überblick: Was macht den Rwenzori Mountains National Park besonders?",
+      "content": [
+        "Der Rwenzori Mountains National Park im Westen Ugandas ist seit 1994 UNESCO-Welterbe. Zusammen mit dem Bwindi Impenetrable National Park ist er einer von nur zwei ugandischen Nationalparks, die auf der UNESCO-Welterbeliste stehen. Grund für die Auszeichnung sind nicht nur die letzten tropischen Gletscher Afrikas, sondern vor allem die einzigartige Afro-Alpine Vegetation mit Riesenlobelien und Riesensenecios, die es in dieser Form nirgendwo sonst auf der Erde gibt.",
+        "Das Gebirge beherbergt mehr als 20 hochalpine Seen, die sich zwischen Gletschern, Bergmooren und der surrealen Hochgebirgslandschaft verteilen. Mit dem Margherita Peak auf dem Mount Stanley (5.109 Meter) liegt hier zudem der dritthöchste Punkt Afrikas – nach Kilimanjaro und Mount Kenya."
+      ]
+    },
+    {
+      "id": "besucherzahlen-und-bedeutung-wie-stark-waechst-der-rwenzori-",
+      "title": "Besucherzahlen und Bedeutung: Wie stark wächst der Rwenzori-Tourismus?",
+      "content": [
+        "2025 verzeichnete der Park laut MTWA Statistical Abstract 2025 ein Besucherwachstum von 117,7 Prozent – das stärkste unter Ugandas Nationalparks.",
+        "2025 wuchs die Besucherzahl des Rwenzori Mountains National Park um 117,7 Prozent gegenüber dem Vorjahr, so das MTWA Statistical Abstract 2025. Das macht den Park zu einem der am schnellsten wachsenden Reiseziele unter Ugandas zehn Nationalparks und unterstreicht seine zunehmende Bedeutung für die Uganda-Reiseplanung 2026.",
+        "Der Rwenzori Destination Management Plan 2025-2030 des Uganda Tourism Board beziffert die jährliche Zahl der Bergsteiger auf rund 7.703, hinzu kommen etwa 20.000 Vogelbeobachter pro Jahr. Mit einem einzigen Hauptveranstalter, der Rwenzori Mountaineering Services, bleibt das Gebirge trotz des Wachstums deutlich weniger überlaufen als etablierte Trekkingziele wie der Kilimanjaro."
+      ]
+    },
+    {
+      "id": "mountains-of-the-moon-geschichte-und-naturraum",
+      "title": "Mountains of the Moon: Geschichte und Naturraum",
+      "content": [
+        "Die Rwenzori Mountains sind ein tektonisches Horstgebirge mit schrumpfenden Gletschern und einer Vegetation, die an eine andere Welt erinnert.",
+        "Schon der griechische Geograph Ptolemäus beschrieb im 2. Jahrhundert n. Chr. die \"Mondberge\" als Quelle des Nils. Henry Morton Stanley war 1888 der erste Europäer, der das Gebirge aus der Nähe sah – permanente Wolken hielten die Gipfel bis ins 20. Jahrhundert weitgehend unerforscht.",
+        "Anders als der Kilimanjaro oder Mount Kenya ist das Rwenzori-Gebirge kein einzelner Vulkan, sondern ein tektonisches Horstgebirge, emporgehoben im ostafrikanischen Grabenbruch. Sechs Gipfel überragen die 4.500-Meter-Marke. Die letzten tropischen Gletscher Afrikas liegen hier, schrumpfen jedoch durch den Klimawandel rapide. In den Höhenzonen wachsen Riesenlobelien und baumartige Riesensenecios, darunter moosbehangene Wälder, die der Landschaft eine surreale Atmosphäre verleihen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Ist der Rwenzori Mountains National Park ein UNESCO-Welterbe?",
+      "a": "Ja, der Park ist seit 1994 UNESCO-Welterbe – einer von zwei ugandischen Nationalparks auf der Welterbeliste, neben Bwindi Impenetrable."
+    },
+    {
+      "q": "Wie viele Seen gibt es im Rwenzori Mountains National Park?",
+      "a": "Der Park verfügt über mehr als 20 hochalpine Seen, eingebettet in Gletscher, Bergmoore und die afro-alpine Hochgebirgslandschaft."
+    },
+    {
+      "q": "Wie stark ist der Besuch des Parks 2025 gewachsen?",
+      "a": "Laut MTWA Statistical Abstract 2025 wuchs die Besucherzahl 2025 um 117,7 Prozent – das stärkste Wachstum unter Ugandas Nationalparks."
+    },
+    {
+      "q": "Wie hoch ist der höchste Punkt im Rwenzori Mountains National Park?",
+      "a": "Der Margherita Peak auf dem Mount Stanley erreicht 5.109 Meter und ist damit der dritthöchste Punkt Afrikas."
+    },
+    {
+      "q": "Welche anderen Nationalparks Ugandas stehen auf der UNESCO-Welterbeliste?",
+      "a": "Neben dem Rwenzori Mountains National Park steht nur der Bwindi Impenetrable National Park auf der UNESCO-Welterbeliste."
+    }
+  ],
+  "quellen": [
+    "The Lake Victoria Fisheries Organization Profile – Stop Illegal Fishing",
+    "Fischfang im Viktoriasee: Darwins Alptraum zuende? | Brot für die Welt",
+    "African Fish Eagle - Uganda (“Haliaeetus vocifer”) - Uganda Birding Safaris & Tours",
+    "African Fish-eagle | The Peregrine Fund",
+    "Haliaeetus vocifer (African fish eagle) | INFORMATION | Animal Diversity Web",
+    "African fish eagle - Wikipedia",
+    "African wild dog | Canids",
+    "African Painted Dog Conservation Efforts",
+    "African Wild Dog (Lycaon pictus) - Wildlife ACT",
+    "Tourism Uganda | Ministry of Tourism Wildlife and Antiquities | Kampala",
+    "Uganda Wildlife Authority - UWA",
+    "Best Time To Go Gorilla Trekking in Africa - Primate Safaris Travels"
+  ],
+  "hopeplatform": {
+    "draft_id": "b45f49d6-34b2-4ec3-959b-23d11eb0854e",
+    "erzeugt_am": "2026-12-05",
+    "zuletzt": "2026-12-05"
+  }
+}
