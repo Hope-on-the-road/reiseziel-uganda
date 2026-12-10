@@ -87,7 +87,10 @@
     }
   ],
   "quellen": [
-    { "titel": "Uganda Wildlife Authority (UWA): Introduction of low season gorilla and chimpanzee permit rates and revised tariff structure, Mitteilung vom 26.02.2026", "url": "https://ugandawildlife.org/wp-content/uploads/2026/03/Tariff-changes-2026-2027.pdf" },
+    {
+      "titel": "Uganda Wildlife Authority (UWA): Introduction of low season gorilla and chimpanzee permit rates and revised tariff structure, Mitteilung vom 26.02.2026",
+      "url": "https://ugandawildlife.org/wp-content/uploads/2026/03/Tariff-changes-2026-2027.pdf"
+    },
     "Gorilla Trekking Uganda -- Der komplette Guide 2026",
     "Ugandische Kueche",
     "Wirtschaft und Waehrung Ugandas",
@@ -104,5 +107,13 @@
   "hopeplatform": {
     "draft_id": "60066712-1918-4f52-97c4-4b077e52a480",
     "erzeugt_am": "2026-08-26"
-  }
+  },
+  "image": {
+    "url": "https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1781268589892_fvb7.jpg",
+    "alt": "Ein majestätischer Gorilla sitzt hoch oben in den Ästen und nährt sich ruhig von Blättern und Vegetation.",
+    "credit": "Foto: Mark Suer / Hope on the Road",
+    "width": 1920,
+    "height": 1440
+  },
+  "image_id": "uganda_1781268589892_fvb7"
 }
