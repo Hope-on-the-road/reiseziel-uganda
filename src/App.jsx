@@ -1,6 +1,7 @@
 import { Routes, Route, Link, Navigate, useLocation, useParams } from 'react-router-dom'
 import { useEffect, lazy, Suspense } from 'react'
 import { usePhotos, usePhotosByCluster } from './usePhotos.js'
+import { istPublisherArtikel } from './data/artikel-loader.js'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import EntdeckenSection from './components/EntdeckenSection.jsx'
@@ -140,7 +141,9 @@ function RuandaPage({ photos, clusters }) {
 }
 
 export default function App() {
-  const { photos, loaded } = usePhotos()
+  // Publisher-Artikel brauchen die Mediathek nicht: keine Medien-Abfrage im Browser.
+  const { pathname } = useLocation()
+  const { photos, loaded } = usePhotos(!istPublisherArtikel(pathname))
   const clusters = usePhotosByCluster(photos)
 
   if (!loaded) {

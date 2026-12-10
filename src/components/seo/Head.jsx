@@ -49,6 +49,9 @@ export default function Head({ title, description, canonical, ogImage, ogType = 
       set('property', 'og:image:width', '1200')
       set('property', 'og:image:height', '630')
       set('name', 'twitter:image', ogImage)
+    } else if (ogImage === null) {
+      // Ausdruecklich kein Bild: auch das Standardbild aus index.html entfernen.
+      document.querySelectorAll('meta[property^="og:image"], meta[name="twitter:image"]').forEach(el => el.remove())
     }
 
     set('name', 'twitter:card', 'summary_large_image')

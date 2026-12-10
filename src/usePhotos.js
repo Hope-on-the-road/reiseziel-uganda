@@ -22,12 +22,17 @@ function setCache(data) {
   } catch {}
 }
 
-export function usePhotos() {
+/**
+ * `aktiv = false`: nichts laden (Publisher-Artikel tragen ihr Bild selbst). Wechselt die Route
+ * spaeter auf eine Seite mit Mediathek, wird dann geladen.
+ */
+export function usePhotos(aktiv = true) {
   const cached = getCached()
   const [photos, setPhotos] = useState(cached || [])
   const [loaded, setLoaded] = useState(!!cached)
 
   useEffect(() => {
+    if (!aktiv) return
     // Cache noch gültig — kein Supabase-Aufruf nötig
     if (getCached()) return
     loadPhotos().then(data => {
@@ -38,9 +43,9 @@ export function usePhotos() {
       console.error('Photo load error:', err)
       setLoaded(true)
     })
-  }, [])
+  }, [aktiv])
 
-  return { photos, loaded }
+  return { photos, loaded: loaded || !aktiv }
 }
 
 export function usePhotosByCluster(photos) {
