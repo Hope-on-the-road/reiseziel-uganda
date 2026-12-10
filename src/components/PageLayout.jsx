@@ -209,7 +209,7 @@ function PhotoHero({ photo, title, subtitle, breadcrumbs }) {
       {/* Background */}
       <div className="absolute inset-0">
         {photo?.thumbnail_url ? (
-          <img src={photo.thumbnail_url} alt={title} className="w-full h-full object-cover" loading="eager" />
+          <img src={photo.thumbnail_url} alt={photo.alt || title} className="w-full h-full object-cover" loading="eager" />
         ) : (
           <div className="w-full h-full bg-gradient-to-br from-jungle-800 via-jungle-900 to-earth-900" />
         )}
@@ -227,6 +227,9 @@ function PhotoHero({ photo, title, subtitle, breadcrumbs }) {
           <p className="text-white/70 text-sm sm:text-base md:text-lg max-w-2xl font-light">
             {subtitle}
           </p>
+        )}
+        {photo?.credit && (
+          <p className="text-white/50 text-xs mt-3">{photo.credit}</p>
         )}
       </div>
     </div>
@@ -601,7 +604,7 @@ function AuthorBox() {
   )
 }
 
-export default function PageLayout({ page, heroPhoto, contentPhotos = [] }) {
+export default function PageLayout({ page, heroPhoto, contentPhotos = [], ohneStandardbild = false }) {
   const baseUrl = 'https://www.reiseziel-uganda.de'
   const breadcrumbItems = (page.breadcrumbs || []).map(b => ({
     ...b, url: b.href ? `${baseUrl}${b.href}` : undefined,
@@ -632,7 +635,7 @@ export default function PageLayout({ page, heroPhoto, contentPhotos = [] }) {
         title={page.title}
         description={page.metaDescription}
         canonical={`${baseUrl}${page.slug}`}
-        ogImage={heroPhoto?.thumbnail_url}
+        ogImage={heroPhoto?.thumbnail_url ?? (ohneStandardbild ? null : undefined)}
         publishedTime={page.publishedTime}
         modifiedTime={page.modifiedTime}
       />

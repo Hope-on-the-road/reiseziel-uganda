@@ -26,5 +26,14 @@ export const artikelSeiten = Object.fromEntries(
   }),
 )
 
+/**
+ * Publisher-Artikel tragen ihr Titelbild selbst (Feld `image`, gewaehlt vom Bildmatcher der
+ * HopePlatform). Fuer sie wird im Browser keine Mediathek geladen; ohne `image` gibt es kein Bild.
+ */
+export function istPublisherArtikel(slug) {
+  const s = String(slug || '').replace(/^\/+|\/+$/g, '')
+  return s in artikelSeiten && !(s in standalonePages)
+}
+
 /** Alles, was StandalonePage rendern kann. Handseiten zuletzt — sie gewinnen. */
 export const alleSeiten = { ...artikelSeiten, ...standalonePages }
