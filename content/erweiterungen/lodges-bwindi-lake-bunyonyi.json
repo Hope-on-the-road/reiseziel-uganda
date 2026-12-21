@@ -61,6 +61,17 @@
         "Luxus (ab 300 USD): Bwindi Lodge (Buhoma), Nkuringo Gorilla Camp Lodge (Nkuringo), Bunyonyi Overland Resort (Lake Bunyonyi). Unvergessliche Lage, exzellente Küche, Full-Service.",
         "Entscheidungshilfe: Wer zum ersten Mal nach Uganda kommt, wählt Buhoma. Wer ein zweites Trekking macht oder ein ruhigeres Erlebnis sucht, zieht Rushaga oder Nkuringo in Betracht. Der Lake Bunyonyi eignet sich als Ergänzung für alle – besonders wenn noch ein bis zwei Tage für Entspannung nach dem Trekking eingeplant sind. Eine Übersicht aller Unterkunftsarten in Uganda findest du im Beitrag Unterkünfte in Uganda: Der komplette Überblick."
       ]
+    },
+    {
+      "id": "anreise-hoehenlage-und-praktische-infos-zum-lake-bunyonyi",
+      "title": "Anreise, Höhenlage und praktische Infos zum Lake Bunyonyi",
+      "content": [
+        "Lake Bunyonyi liegt rund 45 Autominuten von Kabale entfernt auf etwa 1.970 Metern Höhe und gilt als sicher zum Schwimmen.",
+        "Lake Bunyonyi liegt rund 45 Autominuten von Kabale entfernt auf etwa 1.970 Metern Höhe und zählt damit zu den höchstgelegenen Seen Afrikas. Die Zufahrtsstraße Kabale–Lake Bunyonyi wird im Rahmen des Fourth National Development Plan auf einem Abschnitt von 8 Kilometern ausgebaut, was die Anreise in den kommenden Jahren voraussichtlich weiter erleichtert.",
+        "Der See gilt als bilharziosefrei und frei von Krokodilen – Kinder können hier daher bedenkenlos schwimmen. Zwischen den Inseln verkehren traditionell Einbäume (Dugout Canoes) der Bakiga als häufigstes Fortbewegungsmittel; wer ein authentisches Erlebnis sucht, bucht eine Kanu-Tour statt des Motorboots.",
+        "Die beste Reisezeit deckt sich mit den ugandischen Trockenzeiten von Juni bis September und von Dezember bis Februar. Sprachlich liegt die Region im Einzugsgebiet von Runyankole-Rukiga. Zwei gängige Höflichkeitsfloskeln: \"Agandi\" (Wie geht es dir?) und \"Nimarungi\" (Mir geht es gut) – mehr Sprachbasics findest du in unserem Überblick zu Sprachen in Uganda.",
+        "Preislich bietet der Lake Bunyonyi ein gutes Preis-Leistungs-Verhältnis: Seeblick kostet hier deutlich weniger als in vergleichbaren europäischen Destinationen. Viele Reisende kombinieren den Aufenthalt zudem mit dem nahegelegenen Mgahinga Gorilla National Park. Wer tiefer in die Inselgeschichte und -kultur eintauchen möchte, findet weiterführende Infos auf unserer Seite zu den 29 Inseln des Lake Bunyonyi sowie im regionalen Überblick zu Lake Bunyonyi. Für Familien mit Kindern lohnt sich zusätzlich ein Blick in unseren Ratgeber Uganda mit Kindern, und wer die Reisezeit für die ganze Uganda-Route planen will, findet Orientierung unter Beste Reisezeit Uganda."
+      ]
     }
   ],
   "faqs": [
@@ -91,6 +102,22 @@
     {
       "q": "Was kostet eine Übernachtung am Lake Bunyonyi?",
       "a": "Die Spanne reicht von etwa 20 USD (einfache Guesthouses und Camping) über 80-200 USD (Mittelklasse-Lodges wie Arcadia Cottages oder Bunyonyi Overland Resort) bis zu gehobeneren Optionen ab 300 USD."
+    },
+    {
+      "q": "Welche Lodge in Buhoma ist die beste?",
+      "a": "Das hängt vom Budget ab. Im Luxussegment ist das Bwindi Lodge die erste Adresse. Im Mittelklasse-Bereich bietet die Gorilla Bluff Lodge ein ausgezeichnetes Verhältnis aus Lage, Service und Preis. Im Budget-Bereich ist das Bwindi Community Camp empfehlenswert – günstig und mit direktem Beitrag zur Community."
+    },
+    {
+      "q": "Ist Lake Bunyonyi den Umweg wert?",
+      "a": "Ja, wenn mindestens ein freier Tag eingeplant ist. Lake Bunyonyi ist einer der schönsten Orte Ugandas – malerischer Kratersee, 29 Inseln, Terrassen-Hügel. Er liegt rund 45 Minuten von Kabale entfernt und ist die natürliche Ergänzung zu einem Gorilla-Trekking in Bwindi oder Buhoma."
+    },
+    {
+      "q": "Ist Schwimmen im Lake Bunyonyi sicher?",
+      "a": "Ja. Der See gilt als bilharziosefrei und frei von Krokodilen, daher können auch Kinder bedenkenlos schwimmen."
+    },
+    {
+      "q": "Lässt sich ein Besuch am Lake Bunyonyi mit dem Mgahinga Gorilla National Park kombinieren?",
+      "a": "Ja, das ist eine häufige Kombination. Viele Reisende verbinden Bwindi, Lake Bunyonyi und Mgahinga zu einer gemeinsamen Route im Südwesten Ugandas."
     }
   ],
   "quellen": [
@@ -100,11 +127,13 @@
     "Sprachen in Uganda",
     "Uganda mit Kindern",
     "Unterkuenfte in Uganda: Der komplette Ueberblick",
-    "Die 29 Inseln des Lake Bunyonyi: Von Lepra-Stationen bis zur Punishment Island"
+    "Die 29 Inseln des Lake Bunyonyi: Von Lepra-Stationen bis zur Punishment Island",
+    "Lake Mutanda und Lake Mulehe",
+    "Explore Lake Victoria: A Guide to Tanzania's Iconic Lake"
   ],
   "hopeplatform": {
-    "draft_id": "03ee25f7-c20c-47f1-9344-a7e22ac0602a",
+    "draft_id": "3e0e432b-0afc-4bd1-901c-f84ee34a6ad7",
     "erzeugt_am": "2026-11-20",
-    "zuletzt": "2026-11-20"
+    "zuletzt": "2026-12-21"
   }
 }
