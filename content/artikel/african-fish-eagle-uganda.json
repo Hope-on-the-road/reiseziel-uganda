@@ -5,7 +5,7 @@
   "subtitle": "Der African Fish Eagle ist einer der markantesten Greifvögel Afrikas und in Uganda vor allem bei Boots-Safaris an großen Gewässern zu sehen.",
   "metaDescription": "African Fish Eagle in Uganda: Erkennungsmerkmale, Lebensraum und wo du den Greifvogel bei Boots-Safaris beobachten kannst.",
   "publishedTime": "2026-10-02",
-  "modifiedTime": "2026-10-02",
+  "modifiedTime": "2026-12-21",
   "kurzantwort": "Der African Fish Eagle ist an seinem weißen Kopf und Brustgefieder, dem braunen Körper und seiner Größe von 63 bis 77 Zentimetern gut zu erkennen.",
   "sections": [
     {
@@ -27,6 +27,21 @@
       "id": "verhalten-jagd-paarung-und-lebensweise",
       "title": "Verhalten: Jagd, Paarung und Lebensweise",
       "content": "Der African Fish Eagle jagt von Ansitzwarten aus nach Fisch und lebt meist monogam in lebenslangen Paarbindungen.\n\nDie Nahrung des African Fish Eagle besteht überwiegend aus Fisch, den er im Sturzflug von einem erhöhten Sitzplatz aus mit den Krallen aus dem Wasser greift. Dafür nutzt der Vogel spezielle Greifstrukturen an den Zehen, sogenannte Spiricules, die helfen, glitschige Beute festzuhalten — eine Anpassung, die er mit dem Fischadler teilt.\n\nBeim Paarverhalten gilt die Art als monogam: Paare bleiben meist lebenslang zusammen. Die Balz umfasst auffällige Flugmanöver, bei denen sich die Partner mitunter in der Luft an den Krallen fassen und gemeinsam im Sturzflug wirbeln. Die Brutzeit findet in der Regel einmal jährlich statt, wobei der genaue Zeitpunkt je nach Region variieren kann."
+    },
+    {
+      "id": "koerpermasse-und-erkennungsmerkmale-im-detail",
+      "title": "Körpermaße und Erkennungsmerkmale im Detail",
+      "content": "Diese Körpermaße stammen aus einer allgemeinen Artenbeschreibung des Haliaeetus vocifer und gelten für die Art insgesamt, nicht speziell für die ugandische Population. Sie helfen dennoch bei der sicheren Bestimmung vor Ort, da sie die typische Größe des Vogels im Vergleich zu anderen Greifvögeln am Wasser einordnen.\n\nDie Flügelspannweite liegt zwischen 175 und 210 Zentimetern, die Körperlänge zwischen 63 und 77 Zentimetern. Das Gewicht erwachsener Tiere bewegt sich zwischen 2,1 und 3,6 Kilogramm. Weibliche African Fish Eagles sind etwa 10 bis 15 Prozent größer und bulkiger als Männchen – ein Merkmal, das bei der Beobachtung von Paaren auffällt, da Männchen und Weibchen oft gemeinsam auf überhängenden Ästen nahe des Wassers sitzen.\n\nCharakteristisch bleibt der kontrastreiche weiße Kopf und die weiße Brust gegenüber dem dunkelbraunen Körper sowie der markante, weithin hörbare Ruf, der als eines der bekanntesten Geräusche afrikanischer Gewässerlandschaften gilt."
+    },
+    {
+      "id": "verbreitung-lebensraum-und-lebenserwartung",
+      "title": "Verbreitung, Lebensraum und Lebenserwartung",
+      "content": "Der African Fish Eagle lebt in ganz sub-Sahara-Afrika zwischen den Breitengraden 17°N und 35°S, bevorzugt Gewässer jeder Art und erreicht in freier Wildbahn ein Alter von 16 bis 24 Jahren.\n\nAuch diese Angaben beziehen sich auf die Gesamtverbreitung der Art in Afrika und nicht ausschließlich auf Uganda. Sie ordnen die ugandische Population in den größeren geografischen Kontext ein.\n\nDer African Fish Eagle kommt in ganz sub-Sahara-Afrika vor – von Mauretanien, Mali, Niger, Tschad, Sudan und Eritrea im Norden bis zum Atlantik im Westen, dem Indischen Ozean im Osten und Südafrika im Süden. Er ist zwischen den Breitengraden 17°N und 35°S anzutreffen. Bevorzugte Lebensräume sind Flüsse, Seen, Überschwemmungsgebiete, Küsten, Flussmündungen, Mangrovenlagunen und Sümpfe – also durchweg Gewässer, wie sie auch in Uganda an Nil, Victoriasee und zahlreichen weiteren Seen zu finden sind.\n\nIn der Höhe kann der Vogel bis zu 4000 Meter beobachtet werden, hält sich aber normalerweise unterhalb von 1500 Metern auf. Die Jungvogel-Sterblichkeit ist hoch: Nur etwa 5 Prozent der Jungvögel erreichen das Erwachsenenalter. Wer das Erwachsenenalter erreicht, kann in freier Wildbahn zwischen 16 und 24 Jahre alt werden."
+    },
+    {
+      "id": "was-die-neuen-daten-fuer-die-beobachtung-in-uganda-bedeuten",
+      "title": "Was die neuen Daten für die Beobachtung in Uganda bedeuten",
+      "content": "Die Art-Daten erklären, warum der African Fish Eagle fast ausschließlich an Gewässern zu finden ist und weshalb Sichtungen von Jungvögeln seltener sind als die von Altvögeln.\n\nDa der African Fish Eagle an Gewässer gebunden ist, konzentrieren sich Beobachtungen in Uganda naturgemäß auf Flussläufe, Seen und Feuchtgebiete. Die geringe Überlebensrate von Jungvögeln erklärt zudem, warum bei Beobachtungen überwiegend ausgewachsene Tiere mit dem charakteristischen weißen Kopf gesichtet werden, während das überwiegend braune Jugendkleid seltener auffällt.\n\nKonkrete Angaben zu besonders sichtungsstarken Orten in Uganda sowie aktuelle Bestandszahlen für das Land liegen derzeit nicht als belegte Quelle vor und werden deshalb an dieser Stelle nicht genannt."
     }
   ],
   "fakten": [
@@ -49,6 +64,26 @@
     {
       "label": "Maximale Höhenlage, in der der Vogel vorkommen kann, auch wenn er meist unter 1500 Metern lebt.",
       "value": "bis 4000 m"
+    },
+    {
+      "label": "Flügelspannweite des African Fish Eagle als ausgewachsener Vogel, je nach Geschlecht und Individuum.",
+      "value": "175–210 cm"
+    },
+    {
+      "label": "Körpermasse erwachsener Tiere; Weibchen sind rund 10 bis 15 Prozent größer und bulkiger als Männchen.",
+      "value": "2,1–3,6 kg"
+    },
+    {
+      "label": "Breitengrad-Spanne, innerhalb derer der African Fish Eagle in Afrika vorkommt – von Nordafrika bis Südafrika.",
+      "value": "17°N–35°S"
+    },
+    {
+      "label": "Anteil der Jungvögel, die laut Animal Diversity Web das Erwachsenenalter erreichen – die Jungvogel-Sterblichkeit ist hoch.",
+      "value": "ca. 5 %"
+    },
+    {
+      "label": "Lebenserwartung des African Fish Eagle in freier Wildbahn.",
+      "value": "16–24 Jahre"
     }
   ],
   "faqs": [
@@ -75,13 +110,42 @@
     {
       "q": "Wie erkennt man den African Fish Eagle an seinem Ruf?",
       "a": "Er hat einen lauten, weithin hörbaren Ruf, der ihm den Beinamen 'der Lautrufende' eingebracht hat und oft schon vor der Sichtung auf seine Anwesenheit hinweist."
+    },
+    {
+      "q": "Wie viel wiegt ein African Fish Eagle?",
+      "a": "Erwachsene Tiere wiegen zwischen 2,1 und 3,6 Kilogramm, wobei Weibchen rund 10 bis 15 Prozent schwerer und bulkiger sind als Männchen."
+    },
+    {
+      "q": "Wo kommt der African Fish Eagle außerhalb Ugandas vor?",
+      "a": "Die Art ist in ganz sub-Sahara-Afrika verbreitet, von Mauretanien, Mali, Niger, Tschad, Sudan und Eritrea im Norden bis Südafrika im Süden, zwischen den Breitengraden 17°N und 35°S."
+    },
+    {
+      "q": "In welcher Höhe kann man den African Fish Eagle beobachten?",
+      "a": "Sichtungen sind bis in 4000 Meter Höhe möglich, meist hält sich der Vogel aber unterhalb von 1500 Metern auf, nahe an Gewässern."
+    },
+    {
+      "q": "Wie alt wird ein African Fish Eagle in freier Wildbahn?",
+      "a": "Die Lebenserwartung in freier Wildbahn liegt zwischen 16 und 24 Jahren."
+    },
+    {
+      "q": "Wie viele Jungvögel überleben bis zum Erwachsenenalter?",
+      "a": "Nur etwa 5 Prozent der Jungvögel erreichen das Erwachsenenalter, der größte Teil der Jungtiere überlebt diese Phase nicht."
     }
   ],
   "quellen": [
     "African Fish Eagle - Uganda (\"Haliaeetus vocifer\") - Uganda Birding Safaris & Tours",
     "Haliaeetus vocifer (African fish eagle) | INFORMATION | Animal Diversity Web",
     "African Fish-eagle | The Peregrine Fund",
-    "African fish eagle - Wikipedia"
+    "African fish eagle - Wikipedia",
+    "African Fish Eagle - Uganda (“Haliaeetus vocifer”) - Uganda Birding Safaris & Tours",
+    "The Lake Victoria Fisheries Organization Profile – Stop Illegal Fishing",
+    "African wild dog | Canids",
+    "African Painted Dog Conservation Efforts",
+    "African Wild Dog (Lycaon pictus) - Wildlife ACT",
+    "Lake Victoria | Uganda Tourist",
+    "Uganda - Entebbe and Lake Victoria",
+    "Explore Lake Victoria: A Guide to Tanzania's Iconic Lake",
+    "Malaria Vectors in Lake Victoria and Adjacent Habitats in Western Kenya - PMC"
   ],
   "hopeplatform": {
     "draft_id": "d11da02f-67ce-4473-9ff4-995ccd8c8f73",
