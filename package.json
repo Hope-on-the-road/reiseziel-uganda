@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/pruefe-sicherheit.mjs && vite build",
     "build:sitemap": "node scripts/generate-sitemap.mjs",
     "build:prerender": "vite build && node scripts/prerender.mjs",
     "deploy": "npm run build:sitemap && npm run build:prerender && npx netlify-cli deploy --prod --dir=dist --site=59dabea9-c56c-494b-8c74-b2517a160ad7",

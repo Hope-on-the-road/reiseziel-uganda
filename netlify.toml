@@ -1,5 +1,5 @@
 [build]
-  command = "npm run build:sitemap && npx puppeteer browsers install chrome && npm run build:prerender"
+  command = "node scripts/pruefe-sicherheit.mjs && npm run build:sitemap && npx puppeteer browsers install chrome && npm run build:prerender"
   publish = "dist"
 
 [build.environment]
