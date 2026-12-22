@@ -42,12 +42,12 @@ export default function LakeMbouroVogelPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Uferzone am Lake Mburo im Südwesten Ugandas — Foto: Mark Suer"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754966965_0xc4.jpg"
+            alt="Sonnenuntergang über Savanne und Wasser in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Südwestliches Uganda — Foto: Mark Suer
+            Sonnenuntergang über Savanne und Wasser in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 

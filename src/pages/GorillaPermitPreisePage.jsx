@@ -36,13 +36,13 @@ export default function GorillaPermitPreisePage() {
         {/* Hero-Bild */}
         <figure className="w-full max-h-96 overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, Bwindi-Region, Uganda"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780745549245_zien.jpg"
+            alt="Berggorilla beim Fressen in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
             loading="eager"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-1 bg-gray-50">
-            Buhoma, Bwindi-Region — Foto: Mark Suer, 21. Juni 2026
+            Berggorilla beim Fressen in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 

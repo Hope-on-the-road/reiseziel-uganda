@@ -42,12 +42,12 @@ export default function KiebitzArtenUgandaPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Offene Graslandschaft am Kazinga-Kanal, Queen Elizabeth Nationalpark Uganda — Foto: Mark Suer"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754966965_0xc4.jpg"
+            alt="Sonnenuntergang über Savanne und Wasser in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Queen Elizabeth Nationalpark, Januar 2026 — Lebensraum mehrerer Kiebitz-Arten. Foto: Mark Suer
+            Sonnenuntergang über Savanne und Wasser in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -178,16 +178,6 @@ export default function KiebitzArtenUgandaPage() {
                 Der Langzehenkiebitz nimmt unter den ugandischen Kiebitzen eine Sonderstellung ein, weil er ausschließlich auf schwimmenden Wasserpflanzen und an Papyrusrändern lebt. Dieser Lebensraum ist in Uganda durch Papyrussümpfe entlang von Seen und Flüssen vertreten, steht aber durch Entwässerung und Landnutzungsveränderungen unter Druck. Die Population des Langzehenkiebitz in Uganda ist deshalb sensibler gegenüber Habitatveränderungen als die der häufigeren Arten.
               </p>
 
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                  alt="Feuchtgebiet am Kazinga-Kanal, Queen Elizabeth Nationalpark Uganda — Foto: Mark Suer"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Kazinga-Kanal, Januar 2026 — Feuchtgebietsränder gehören zu den artenreichsten Vogelstandorten Ugandas. Foto: Mark Suer
-                </figcaption>
-              </figure>
             </div>
           </section>
 

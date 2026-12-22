@@ -41,13 +41,13 @@ export default function NachhaltigerTourismusUgandaPage() {
         {/* Hero Image */}
         <figure className="w-full max-h-[480px] overflow-hidden m-0">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Drei Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, Uganda – ein Moment unmittelbarer Gemeinschaft"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780743125033_da09.jpg"
+            alt="Weiter Blick über ein grünes Tal und Hügel in Uganda — Foto: Mark Suer"
             className="w-full object-cover object-center"
             style={{ maxHeight: '480px' }}
           />
           <figcaption className="text-sm text-gray-500 text-center py-2 px-4">
-            Buhoma, Juni 2026 — Foto: Mark Suer
+            Weiter Blick über ein grünes Tal und Hügel in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -249,19 +249,6 @@ export default function NachhaltigerTourismusUgandaPage() {
             <p className="text-gray-700 leading-relaxed mb-4">
               Energie- und Wasserversorgung spielen ebenfalls eine Rolle für umweltbewusste Reisende. Uganda hat erhebliche Investitionen in Wasserkraft getätigt — die Anlagen Kiira und Nalubaale versorgen erhebliche Teile des Landes mit Strom. Neue Gasprojekte in Bulisa und Kikuube sollen die Kapazität weiter ausbauen. Lodges und Hotels, die auf erneuerbare Energien setzen und Wasser sparsam einsetzen, leisten einen messbaren Beitrag zur Schonung lokaler Ressourcen.
             </p>
-
-            {/* Inline image */}
-            <figure className="my-8 rounded-xl overflow-hidden">
-              <img
-                src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                alt="Gemeinschaft in Buhoma – Menschen unterschiedlichen Alters vor einem Gebäude mit Wellblechdach, Juni 2026"
-                className="w-full object-cover rounded-xl"
-                style={{ maxHeight: '420px' }}
-              />
-              <figcaption className="text-sm text-gray-500 text-center py-2">
-                Buhoma, Juni 2026 — Foto: Mark Suer
-              </figcaption>
-            </figure>
 
             <p className="text-gray-700 leading-relaxed mb-4">
               Der Blick auf das Bild aus Buhoma — aufgenommen am frühen Morgen des 21. Juni 2026 — zeigt Menschen unterschiedlichen Alters, die gemeinsam in die Kamera schauen. Ihre Blicke sind weder bittend noch distanziert. Sie zeigen etwas, das sich nicht inszenieren lässt: die Würde von Menschen, die in schwierigen Verhältnissen trotzdem Kraft und Gemeinschaft finden. Nachhaltiger Tourismus, der diesen Menschen nützt, schaut nicht weg und kauft keine Fassaden — er findet Wege, in echten Austausch zu treten.

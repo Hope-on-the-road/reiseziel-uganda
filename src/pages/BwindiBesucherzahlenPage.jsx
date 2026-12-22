@@ -199,18 +199,6 @@ export default function BwindiBesucherzahlenPage() {
             </p>
           </section>
 
-          {/* Inline-Bild IMG_7551 */}
-          <figure className="my-8 rounded-xl overflow-hidden shadow-md">
-            <img
-              src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-              alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma — Foto: Mark Suer, Juni 2026"
-              className="w-full object-cover max-h-80"
-            />
-            <figcaption className="text-sm text-gray-500 text-center py-2 bg-gray-50">
-              Kinder aus der Nachbarschaft des Waisenhauses in Buhoma. Foto: Mark Suer, 21. Juni 2026
-            </figcaption>
-          </figure>
-
           {/* H2: Bergsteigen und weitere Naturerlebnisse */}
           <section className="mb-12">
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-gray-900 mb-5">

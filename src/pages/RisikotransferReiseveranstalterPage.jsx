@@ -36,13 +36,13 @@ export default function RisikotransferReiseveranstalterPage() {
         {/* Hero-Bild */}
         <figure className="w-full max-h-96 overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Blick auf den Bwindi Impenetrable Forest, Uganda"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780745285230_8b64.jpg"
+            alt="Berggorilla ruht in der Vegetation — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
             loading="eager"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-1 bg-gray-50">
-            Bwindi Impenetrable Forest, Uganda — Foto: Mark Suer
+            Berggorilla ruht in der Vegetation. Foto: Mark Suer
           </figcaption>
         </figure>
 

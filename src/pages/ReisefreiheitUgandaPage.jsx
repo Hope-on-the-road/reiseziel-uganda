@@ -47,13 +47,13 @@ export default function ReisefreiheitUgandaPage() {
         {/* Hero-Bild */}
         <figure className="w-full max-h-[480px] overflow-hidden m-0">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Drei Kinder aus der Nachbarschaft des Waisenhauses in Buhoma stehen vor einem einfachen Lehmgebäude — ein Moment echter Gemeinschaft im Alltag"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1781988036666_n3fd.jpg"
+            alt="Palmen an einer Straße im Sonnenuntergang in Uganda — Foto: Mark Suer"
             className="w-full object-cover"
             loading="eager"
           />
           <figcaption className="text-xs text-gray-500 text-center py-2 px-4">
-            Buhoma, Juni 2026 — Foto: Mark Suer
+            Palmen an einer Straße im Sonnenuntergang in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 

@@ -42,12 +42,12 @@ export default function GlossyIbisUgandaPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Kazinga Channel im Queen Elizabeth Nationalpark, Uganda — ein Lebensraum für Hunderte von Wasservogelarten"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754966965_0xc4.jpg"
+            alt="Sonnenuntergang über Savanne und Wasser in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Queen Elizabeth Nationalpark, Uganda — Foto: Mark Suer
+            Sonnenuntergang über Savanne und Wasser in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -127,17 +127,6 @@ export default function GlossyIbisUgandaPage() {
               <p>
                 Die Konzentration von 84 Prozent aller erfassten Glanzibis-Individuen an diesem einen Standort ist bemerkenswert. Sie zeigt, dass der Kazinga Channel nicht nur ein zufälliger Aufenthaltsort für diese Art ist, sondern ein strukturell wichtiger Lebensraum — offenbar gut geeignet für die spezifischen Nahrungsanforderungen von Plegadis falcinellus in Ugandas Feuchtgebietslandschaft.
               </p>
-
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                  alt="Feuchtgebietslandschaft im Queen Elizabeth Nationalpark, Uganda — Lebensraum des Glanzibis am Kazinga Channel"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Queen Elizabeth Nationalpark — flache Uferzonen am Kazinga Channel bieten ideale Bedingungen für Wasservögel. Foto: Mark Suer
-                </figcaption>
-              </figure>
 
               <h3 className="font-display text-xl font-semibold text-gray-800 mt-6 mb-3">Bootsfahrt als bester Beobachtungsweg</h3>
               <p>

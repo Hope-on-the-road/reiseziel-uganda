@@ -47,12 +47,12 @@ export default function DrahtschlingenWildereiPage() {
         {/* Hero-Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Kinder aus der Buhoma-Nachbarschaft vor einem einfachen Lehmgebäude – ein Moment echter Gemeinschaft in der Nähe des Bwindi-Waldes"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780745647583_g7uo.jpg"
+            alt="Porträt eines Berggorillas mit der Hand am Gesicht — Foto: Mark Suer"
             className="w-full object-cover object-center"
           />
           <figcaption className="text-sm text-gray-500 px-4 py-2 text-center">
-            Buhoma, Juni 2026 – Foto: Mark Suer
+            Porträt eines Berggorillas mit der Hand am Gesicht. Foto: Mark Suer
           </figcaption>
         </figure>
 

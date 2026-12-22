@@ -42,12 +42,12 @@ export default function StareUgandaPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Waldrand in Uganda — Lebensraum vieler Glanzstar-Arten. Foto: Mark Suer"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780743125033_da09.jpg"
+            alt="Weiter Blick über ein grünes Tal und Hügel in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Buhoma, Juni 2026 — Foto: Mark Suer
+            Weiter Blick über ein grünes Tal und Hügel in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -154,17 +154,6 @@ export default function StareUgandaPage() {
               <p>
                 Das Bigodi Wetland Sanctuary ist eines der zugänglichsten Vogelbeobachtungsgebiete Ugandas — zu Fuß begehbar, mit lokalen Guides, die sowohl mit der Avifauna als auch mit den Primaten des Gebiets vertraut sind. Neben Glanzstaren begegnet man hier dem Großen Blauen Turako, verschiedenen Eisvogel-Arten und dem Schuhschnabel in wenigen Stunden Gehzeit.
               </p>
-
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                  alt="Waldrand bei Buhoma, Uganda — Lebensraum für Glanzstare und weitere Vogelarten. Foto: Mark Suer"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Buhoma, Juni 2026 — an Waldrändern wie diesem sind mehrere Glanzstar-Arten gleichzeitig zu beobachten. Foto: Mark Suer
-                </figcaption>
-              </figure>
 
               <h3 className="font-display text-xl font-semibold text-gray-800 mt-6 mb-3">Dichter Regenwald: Eher seltener</h3>
               <p>

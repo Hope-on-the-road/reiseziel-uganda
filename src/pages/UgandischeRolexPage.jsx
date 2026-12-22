@@ -48,13 +48,13 @@ export default function UgandischeRolexPage() {
         {/* Hero-Bild */}
         <figure className="w-full max-h-[480px] overflow-hidden">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, Uganda – Juni 2026"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780767475213_trrd.jpg"
+            alt="Frühstücksteller mit Chapati, Avocado und Tomate — Foto: Mark Suer"
             className="w-full object-cover object-center"
             loading="eager"
           />
           <figcaption className="text-xs text-gray-500 text-center py-2 px-4">
-            Buhoma, Uganda – Juni 2026. Foto: Mark Suer
+            Frühstücksteller mit Chapati, Avocado und Tomate. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -347,19 +347,6 @@ export default function UgandischeRolexPage() {
             von der noch dampfenden Rolle – das sind keine touristischen Inszenierungen.
             Das ist der ugandische Alltag, und man wird darin für einen Moment eingeladen.
           </p>
-
-          {/* Inline-Bild: Kinder Buhoma */}
-          <figure className="my-8 rounded-2xl overflow-hidden">
-            <img
-              src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-              alt="Gemeinschaft in Buhoma – Menschen unterschiedlichen Alters vor einem Gebäude mit Wellblechdach, Juni 2026"
-              className="w-full object-cover max-h-80"
-              loading="lazy"
-            />
-            <figcaption className="text-xs text-gray-500 text-center py-2 px-4">
-              Gemeinschaft in Buhoma – gemeinsames Essen gehört zum täglichen Miteinander. Foto: Mark Suer, Juni 2026
-            </figcaption>
-          </figure>
 
           {/* H2: Für Reisende */}
           <h2 className="font-display text-2xl font-bold text-gray-900 mt-12 mb-4">

@@ -42,12 +42,12 @@ export default function RollerEisvogelUgandaPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-            alt="Savanne im Murchison Falls Nationalpark, Uganda — Foto: Mark Suer"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754189333_levn.jpg"
+            alt="Sonne über goldenem Savannengras in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Murchison Falls Nationalpark, Uganda — Foto: Mark Suer
+            Sonne über goldenem Savannengras in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 

@@ -67,17 +67,6 @@ export default function BerggorillaPortraitPage() {
             Es war ein Morgen im Juni 2026 in Buhoma, dem kleinen Ort am Rand des Bwindi Impenetrable National Park, als wir auf drei Kinder stießen. Sie standen vor einem einfachen Lehmgebäude, leicht verschüchtert, die Kleidung abgenutzt. Sie gehörten zur Nachbarschaft des örtlichen Waisenhauses. Wir luden sie ein, gemeinsam mit uns zu essen. Ein kurzer Moment, unspektakulär — und doch einer, der zeigt, dass hinter jedem Besuch in dieser Region weit mehr steckt als Wildbeobachtung. Buhoma ist beides zugleich: Ausgangspunkt für eines der eindrücklichsten Naturerlebnisse der Welt und ein Ort, an dem Menschen ihren Alltag unter schwierigen Bedingungen gestalten.
           </p>
 
-          <figure className="float-right ml-6 mb-4 max-w-xs">
-            <img
-              src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-              alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, aufgenommen am 21. Juni 2026"
-              className="w-full rounded-lg"
-            />
-            <figcaption className="text-sm text-gray-500 mt-1">
-              Buhoma, 21. Juni 2026 — GPS: -0.9617°N, 29.6109°E. Foto: Mark Suer
-            </figcaption>
-          </figure>
-
           <p className="text-lg text-gray-700 leading-relaxed mb-5">
             Wenige Stunden nach diesem Morgen brachen wir zu einer dreistündigen Wanderung durch den Bergwald auf. Am Ende dieser Wanderung saßen wir, ein paar Meter entfernt, einer Gorilla-Familie gegenüber. Die Tiere zeigten keine Angst, kein Ausweichen. Ein Berggorilla schaute direkt in die Kamera, ruhig und ohne Hast, als wäre unser Besuch die natürlichste Sache der Welt. Diesen Moment habe ich nicht vergessen. Er ist der Grund, warum dieser Artikel mehr sein will als eine biologische Beschreibung — er soll erklären, wer diese Tiere wirklich sind.
           </p>

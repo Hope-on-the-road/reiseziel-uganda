@@ -46,13 +46,13 @@ export default function QuelleNilJinjaPage() {
         {/* Hero Image */}
         <figure className="w-full max-h-[480px] overflow-hidden m-0">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, Uganda – ein Moment unmittelbarer menschlicher Begegnung auf einer Uganda-Reise im Juni 2026"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754966965_0xc4.jpg"
+            alt="Sonnenuntergang über Savanne und Wasser in Uganda — Foto: Mark Suer"
             className="w-full object-cover object-center"
             style={{ maxHeight: '480px' }}
           />
           <figcaption className="text-sm text-gray-500 text-center py-2 px-4 bg-gray-50">
-            Buhoma, Juni 2026 — Foto: Mark Suer
+            Sonnenuntergang über Savanne und Wasser in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 

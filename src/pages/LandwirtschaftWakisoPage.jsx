@@ -47,12 +47,12 @@ export default function LandwirtschaftWakisoPage() {
         {/* Hero-Bild */}
         <figure className="w-full max-h-[480px] overflow-hidden">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Drei Kinder aus der Nachbarschaft des Waisenhauses in Buhoma stehen vor einem Lehmgebäude mit Wellblechdach"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780748349674_tbxm.jpg"
+            alt="Bananenpflanzen und Felder am Hang in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover"
           />
           <figcaption className="text-sm text-gray-500 text-center py-2 px-4">
-            Buhoma, Juni 2026. Foto: Mark Suer
+            Bananenpflanzen und Felder am Hang in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -127,16 +127,6 @@ export default function LandwirtschaftWakisoPage() {
               Lediglich 16,2 Prozent der Haushalte in Wakiso sind noch in der Landwirtschaft tätig. Das klingt nach einem Zeichen von Modernisierung. Doch der erste Blick täuscht: Ein erheblicher Teil der Bevölkerung, die formal in anderen Sektoren arbeitet, betreibt informell Kleintierzucht oder Gemüseanbau im Hinterhof — zur Eigenversorgung, nicht für den Markt. Dass nur 35,8 Prozent der Haushalte als ernährungssicher gelten, zeigt, dass die Abkehr von der Landwirtschaft nicht automatisch zu besserer Versorgung geführt hat.
             </p>
 
-            <figure className="my-8">
-              <img
-                src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                alt="Eine Gruppe von Menschen unterschiedlichen Alters vor einem einfachen Gebäude in Buhoma, Uganda"
-                className="w-full rounded-lg object-cover max-h-96"
-              />
-              <figcaption className="text-sm text-gray-500 text-center mt-2">
-                Gemeinschaft in Buhoma, Juni 2026. Foto: Mark Suer
-              </figcaption>
-            </figure>
           </section>
 
           {/* H2: Agro-Industrialisierung als Entwicklungsstrategie */}

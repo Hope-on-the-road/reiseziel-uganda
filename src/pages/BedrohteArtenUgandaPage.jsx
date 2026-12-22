@@ -261,20 +261,6 @@ export default function BedrohteArtenUgandaPage() {
             </p>
           </section>
 
-          {/* Inline-Bild: Kinder in Buhoma */}
-          <figure className="my-10 rounded-xl overflow-hidden">
-            <img
-              src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-              alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, Uganda – Juni 2026"
-              className="w-full object-cover max-h-80"
-              loading="lazy"
-            />
-            <figcaption className="text-xs text-gray-500 px-2 pt-2">
-              Buhoma, Juni 2026 — die Nähe zwischen Naturschutzgebiet und menschlicher Realität ist in dieser
-              Region besonders spürbar. Foto: Mark Suer.
-            </figcaption>
-          </figure>
-
           {/* H2: Pangoline */}
           <section className="mb-12">
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-gray-900 mb-5">

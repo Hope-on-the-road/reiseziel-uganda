@@ -5,8 +5,7 @@ import { supabase, thumbUrl } from '../supabase.js'
 const SLUG = 'murchison-falls-nationalpark-guide'
 const CANONICAL = `https://www.reiseziel-uganda.de/${SLUG}`
 
-const HERO_URL = 'https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg'
-const COMMUNITY_URL = 'https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg'
+const HERO_URL = 'https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1781985008561_ib22.jpg'
 const GORILLA_URL = 'https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126875589_agqq.jpg'
 
 function PagePhotos({ slug }) {
@@ -105,12 +104,12 @@ export default function MurchisonFallsNationalparkGuidePage() {
         <figure className="relative w-full overflow-hidden" style={{ maxHeight: '520px' }}>
           <img
             src={HERO_URL}
-            alt="Kinder in einem ugandischen Dorf nahe Buhoma — Begegnung während einer Uganda-Reise, Foto: Mark Suer"
+            alt="Die Murchison Falls und der Nil, Foto: Mark Suer"
             className="w-full object-cover object-center"
             style={{ maxHeight: '520px' }}
           />
           <figcaption className="absolute bottom-3 right-4 text-xs text-white/80 bg-black/40 px-2 py-1 rounded">
-            Foto: Mark Suer · Uganda, Juni 2026
+            Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -245,18 +244,6 @@ export default function MurchisonFallsNationalparkGuidePage() {
           <h2 className="font-display text-2xl sm:text-3xl font-bold text-gray-900 mt-12 mb-4">
             Anreise, Unterkunft und praktische Informationen
           </h2>
-
-          <figure className="my-8 overflow-hidden rounded-2xl">
-            <img
-              src={COMMUNITY_URL}
-              alt="Gemeinschaft in Buhoma, Uganda — Menschen als Teil des ugandischen Reiseerlebnisses, Foto: Mark Suer"
-              className="w-full object-cover"
-              style={{ maxHeight: '380px' }}
-            />
-            <figcaption className="text-sm text-gray-500 mt-2 px-1">
-              Uganda ist mehr als seine Parks — die Begegnungen mit Menschen gehören zu den stärksten Reise-Erfahrungen. Buhoma, Juni 2026. Foto: Mark Suer
-            </figcaption>
-          </figure>
 
           <p className="text-lg text-gray-700 leading-relaxed mb-5">
             Die Stadt Masindi ist das logistische Tor zum Murchison Falls Nationalpark und liegt etwa 80 Kilometer südlich des Paraa-Eingangs. Von Kampala aus ist Masindi in drei bis vier Stunden erreichbar. Masindi selbst bietet Unterkünfte für verschiedene Budgets und ist der letzte Ort, an dem Bankautomaten und gut sortierte Supermärkte vorhanden sind, bevor es in den Park geht.

@@ -181,19 +181,6 @@ export default function GrossraubtierUgandaPage() {
             </p>
           </section>
 
-          {/* Inline Foto — Kinder Buhoma */}
-          <figure className="my-8 rounded-xl overflow-hidden">
-            <img
-              src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-              alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma – Foto: Mark Suer, Juni 2026"
-              className="w-full object-cover max-h-[420px]"
-            />
-            <figcaption className="text-sm text-gray-500 mt-2 px-2">
-              Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, Bwindi-Region — Foto: Mark Suer, 21. Juni 2026,
-              GPS: -0.9617°N, 29.6109°E
-            </figcaption>
-          </figure>
-
           {/* H2: Tüpfelhyäne, Wildhund, Gepard */}
           <section className="mb-10">
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-gray-900 mb-4">

@@ -42,12 +42,12 @@ export default function LakeKasyohaKitomiPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Feuchtgebiet in Westuganda nahe dem Queen Elizabeth Nationalpark — Lebensraum für Wasservögel, Reiher und Jacanas"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754966965_0xc4.jpg"
+            alt="Sonnenuntergang über Savanne und Wasser in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Westuganda, Queen-Elizabeth-Gebiet — Foto: Mark Suer
+            Sonnenuntergang über Savanne und Wasser in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -134,17 +134,6 @@ export default function LakeKasyohaKitomiPage() {
               <p>
                 Systematische Zählungen ergaben 46 Vogelarten mit insgesamt 401 erfassten Individuen in diesem Habitat. Bemerkenswert ist weniger die schiere Gesamtzahl als die Qualität: Sechs Arten weisen einen besonderen Schutzstatus auf, darunter der Rothalsspornvogel (Pternistis afer), der regional als gefährdet eingestuft ist und auf nationaler Ebene als verletzlich gilt. Diese Art bevorzugt genau diesen Lebensraum: offenes Grasland mit Gebüschelementen, gemäßigte Beweidung, keine dichte Waldstruktur.
               </p>
-
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                  alt="Graslandzone nahe Maramagambo in Westuganda — Lebensraum für Savannen- und Graslandvögel"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Westuganda — offenes Grasland mit Akazien bietet Lebensraum für gefährdete Savannenarten. Foto: Mark Suer
-                </figcaption>
-              </figure>
 
               <h3 className="font-display text-xl font-semibold text-gray-800 mt-6 mb-3">
                 Kuhreiher als häufigste Art — und was dahintersteht

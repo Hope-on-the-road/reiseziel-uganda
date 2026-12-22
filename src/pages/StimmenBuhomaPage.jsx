@@ -45,14 +45,14 @@ export default function StimmenBuhomaPage() {
         {/* Hero-Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780739326828_wup3.jpg"
-            alt="Besucher im Gespräch mit Kindern in Schuluniformen in Buhoma – Gemeinschaftsarbeit im Bergdorf"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780760291741_mq7v.jpg"
+            alt="Das Dorf Buhoma im Tal mit Bergen im Hintergrund — Foto: Mark Suer"
             className="w-full object-cover object-center"
             fetchpriority="high"
             loading="eager"
           />
           <figcaption className="text-sm text-gray-500 px-4 py-2 text-center">
-            Buhoma, Januar 2026 – Foto: Susanne Suer
+            Das Dorf Buhoma im Tal mit Bergen im Hintergrund. Foto: Mark Suer
           </figcaption>
         </figure>
 

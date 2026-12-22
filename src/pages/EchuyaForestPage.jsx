@@ -42,12 +42,12 @@ export default function EchuyaForestPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Bergwald in Südwestuganda, Albertine Rift — Foto: Mark Suer"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780743125033_da09.jpg"
+            alt="Weiter Blick über ein grünes Tal und Hügel in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Montaner Bergwald im Albertine Graben, Südwestuganda. Foto: Mark Suer
+            Weiter Blick über ein grünes Tal und Hügel in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -231,17 +231,6 @@ export default function EchuyaForestPage() {
               <p>
                 Das Reservat grenzt an landwirtschaftlich genutztes Land — ein in Südwestuganda weit verbreitetes Muster, bei dem Schutzgebiete inmitten einer dicht besiedelten Kulturlandschaft existieren. Dieser Kontext macht den Erhalt des Waldkerns umso wichtiger: Der Echuya-Wald ist eine Insel in einem Meer aus Ackerland, und die in ihm lebenden Arten haben außerhalb keine Ausweichhabitate auf ugandischer Seite.
               </p>
-
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                  alt="Berglandschaft Südwestuganda zwischen Kabale und Kisoro — Foto: Mark Suer"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Die hügelige Landschaft Südwestugandas zwischen Kabale und Kisoro, in der das Echuya Forest Reserve liegt. Foto: Mark Suer
-                </figcaption>
-              </figure>
 
               <p>
                 Die Höhenlage bringt auch klimatische Besonderheiten mit sich: Echuya ist oft wolkenverhangen, die Temperaturen sind kühler als im ugandischen Tiefland, und Regen kann auch in der Trockenzeit einsetzen. Warme Kleidung und wasserdichte Ausrüstung gehören bei jedem Besuch dazu, unabhängig von der Jahreszeit. Das Licht ist in bewölkten Verhältnissen weniger grell als in der Savanne — was für Naturfotografie gute Bedingungen schaffen kann, aber auch Bestimmungen erschwert, wenn Vögel in Gegenlicht sitzen.

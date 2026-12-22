@@ -42,12 +42,12 @@ export default function LoewenQueenElizabethPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, Uganda — Foto: Mark Suer"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754189333_levn.jpg"
+            alt="Sonne über goldenem Savannengras in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Buhoma, Juni 2026 — Foto: Mark Suer
+            Sonne über goldenem Savannengras in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -129,17 +129,6 @@ export default function LoewenQueenElizabethPage() {
               <p>
                 Der Kazinga-Kanal verbindet den Lake George mit dem Lake Edward und ist eines der produktivsten Wildtierwasser Afrikas. Eine Bootsfahrt auf dem Kanal gehört zu den beeindruckendsten Erfahrungen, die Uganda bietet: Flusspferde liegen eng nebeneinander in flachem Wasser, Nilkrokodile sonnen sich auf den Uferbänken, und Büffelherden trinken in wenigen Metern Abstand. Löwen kommen auch hier vor, halten sich aber meist im Landesinneren auf und werden auf Pirschfahrten entlang der Nordstrecken des Parks gesichtet.
               </p>
-
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                  alt="Gemeinschaft in Buhoma, Uganda — Foto: Mark Suer"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Buhoma, Juni 2026 — das südwestliche Uganda ist Ausgangspunkt für Besuche im Queen Elizabeth Nationalpark. Foto: Mark Suer
-                </figcaption>
-              </figure>
 
               <h3 className="font-display text-xl font-semibold text-gray-800 mt-6 mb-3">Der Ishasha-Sektor: Wo Löwen Bäume erklettern</h3>
               <p>

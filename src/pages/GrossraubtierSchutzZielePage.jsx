@@ -229,19 +229,6 @@ export default function GrossraubtierSchutzZielePage() {
             Voraussetzung, ohne die Löwen und Leoparden langfristig nicht überleben können.
           </p>
 
-          {/* Inline-Bild Kinder Buhoma */}
-          <figure className="my-10 rounded-xl overflow-hidden shadow-md">
-            <img
-              src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-              alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, Juni 2026"
-              className="w-full object-cover"
-            />
-            <figcaption className="text-sm text-gray-500 px-4 py-3 bg-gray-50">
-              Kinder aus der Nachbarschaft des Waisenhauses in Buhoma — Naturschutz und
-              Gemeinschaftsentwicklung sind in Uganda untrennbar verbunden. Foto: Mark Suer, Juni 2026
-            </figcaption>
-          </figure>
-
           {/* H2: Erfolgsmessung und Monitoring */}
           <h2 className="font-display text-2xl sm:text-3xl font-bold text-gray-900 mt-12 mb-5">
             Erfolgsmessung: Wie soll das 30-Prozent-Ziel überprüft werden?

@@ -42,12 +42,12 @@ export default function GreifvoegelUgandaPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Offene Savanne im Murchison Falls Nationalpark, Uganda — Foto: Mark Suer"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754189333_levn.jpg"
+            alt="Sonne über goldenem Savannengras in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Murchison Falls Nationalpark — ideales Greifvogelgebiet in Uganda. Foto: Mark Suer
+            Sonne über goldenem Savannengras in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -231,17 +231,6 @@ export default function GreifvoegelUgandaPage() {
               <p>
                 Während meiner insgesamt neun Besuche in Uganda mit über 18 Tagen in der Region habe ich gelernt, dass die eindrücklichsten Vogelbeobachtungen oft nicht geplant waren. Ein Schreiseeadler, der keine zehn Meter über dem Nilboot kreist. Ein Turmfalke, der auf dem Eingangstor eines Camps sitzt und sich nicht stört. Ein Bateleur, der lautlos über eine Grasebene gleitet, bevor er hinter einem Akazienhain verschwindet. Diese Momente entstehen, wenn man verlangsamt — wenn eine Safari nicht von Aktivität zu Aktivität hetzt, sondern bewusst Zeit für Beobachtung lässt.
               </p>
-
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                  alt="Savannelandschaft in Uganda — Foto: Mark Suer"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Offene Landschaft in Uganda — bevorzugter Lebensraum von Turmfalke und anderen Greifvögeln. Foto: Mark Suer
-                </figcaption>
-              </figure>
 
               <p>
                 Für spezialisierte Birding-Reisen empfiehlt sich die Zusammenarbeit mit einem lokalen Vogelführer. Die Artenkenntnis ugandischer Guides in diesem Bereich ist oft bemerkenswert — viele haben jahrelange Felderfahrung und kennen die spezifischen Habitatpräferenzen selbst seltener Arten. Wer gezielt Greifvögel sucht, sollte das dem Guide vor Reisebeginn klar kommunizieren, damit Routen und Zeiten entsprechend geplant werden.

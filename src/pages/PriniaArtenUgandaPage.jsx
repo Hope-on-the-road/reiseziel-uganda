@@ -42,12 +42,12 @@ export default function PriniaArtenUgandaPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-            alt="Dichter Waldunterwuchs in Uganda, Lebensraum von Prinia-Arten — Foto: Mark Suer"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780743713633_weme.jpg"
+            alt="Dichte Bananenpflanzen in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Ugandas Wald- und Savannenzonen bieten Lebensraum für drei dokumentierte Prinia-Arten. Foto: Mark Suer
+            Dichte Bananenpflanzen in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -139,16 +139,6 @@ export default function PriniaArtenUgandaPage() {
                 Das Gesangsrepertoire ist laut und repetitiv: Ein schnell wiederholtes, hartes Zirpen, das aus dichten Grashorsten kommt und den Vogel verrät, bevor er sichtbar wird. In der Brutzeit singen Männchen auch von exponierten Stengeln aus — einer der wenigen Momente, in denen die Art gut zu fotografieren ist.
               </p>
 
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-                  alt="Graslandhabitat im Murchison Falls Nationalpark, Uganda — Foto: Mark Suer"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Offene Savannenflächen im Murchison Falls Nationalpark: typisches Habitat der Fahlflankensängerin. Foto: Mark Suer
-                </figcaption>
-              </figure>
             </div>
           </section>
 

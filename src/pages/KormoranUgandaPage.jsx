@@ -42,12 +42,12 @@ export default function KormoranUgandaPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Nil im Murchison Falls Nationalpark, Uganda — Lebensraum des Großkormorans an Ugandas großem Fluss"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754966965_0xc4.jpg"
+            alt="Sonnenuntergang über Savanne und Wasser in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Murchison Falls Nationalpark, Uganda — Foto: Mark Suer
+            Sonnenuntergang über Savanne und Wasser in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -135,17 +135,6 @@ export default function KormoranUgandaPage() {
               <p>
                 Im Oktober 2024 war genau das der Fall: Die Felsen oberhalb des Wasserfalls und die Ufervegetation entlang der Fahrtroute waren von Kormoranen besetzt. Das Flügelaufspreizen in der Sonne gehört zu den Bildern, die man von dieser Fahrt mitnimmt. Neben Kormoranen tauchen auf derselben Strecke regelmäßig Afrikanische Fischadler, Malachit-Eisvögel, Rieseneisvögel, Kuhreiher, Graureiher und verschiedene Arten von Geiern auf — die Artenvielfalt auf der Nilbootsfahrt ist außergewöhnlich.
               </p>
-
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                  alt="Wasservögel am Nil, Murchison Falls Nationalpark Uganda — typischer Lebensraum des Großkormorans"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Murchison Falls Nationalpark, Uganda — der untere Nil ist Kernlebensraum des Großkormorans. Foto: Mark Suer
-                </figcaption>
-              </figure>
 
               <h3 className="font-display text-xl font-semibold text-gray-800 mt-6 mb-3">Wasservögel im Kontext: Ein artenreiches Gewässer</h3>
               <p>

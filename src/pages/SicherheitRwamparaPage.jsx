@@ -46,12 +46,12 @@ export default function SicherheitRwamparaPage() {
         {/* Hero Bild */}
         <figure className="w-full max-h-[480px] overflow-hidden m-0">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Kinder aus der Nachbarschaft des Waisenhauses in Buhoma, Südwestuganda – ein Moment echter Begegnung im Juni 2026"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780748349674_tbxm.jpg"
+            alt="Bananenpflanzen und Felder am Hang in Uganda — Foto: Mark Suer"
             className="w-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 text-right px-4 py-1">
-            Foto: Mark Suer, Juni 2026 — Buhoma, Südwestuganda
+            Bananenpflanzen und Felder am Hang in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 

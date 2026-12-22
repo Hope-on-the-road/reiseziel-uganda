@@ -42,12 +42,12 @@ export default function SporenkiebitzUgandaPage() {
         {/* Hero */}
         <figure className="w-full max-h-[520px] overflow-hidden bg-gray-100">
           <img
-            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782126942082_jlwe.jpg"
-            alt="Kazinga-Kanal im Queen Elizabeth Nationalpark, Uganda — Foto: Mark Suer"
+            src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1780754966965_0xc4.jpg"
+            alt="Sonnenuntergang über Savanne und Wasser in Uganda — Foto: Mark Suer"
             className="w-full h-full object-cover object-center"
           />
           <figcaption className="text-xs text-gray-500 px-4 py-2 bg-gray-50">
-            Queen Elizabeth Nationalpark, Uganda — Foto: Mark Suer
+            Sonnenuntergang über Savanne und Wasser in Uganda. Foto: Mark Suer
           </figcaption>
         </figure>
 
@@ -147,17 +147,6 @@ export default function SporenkiebitzUgandaPage() {
               <p>
                 Was eine Bootsafari auf dem Kazinga-Kanal fuer Vogelbeobachter so wertvoll macht: Die Voegel sind deutlich weniger scheu als an von Fussgaengern begehbaren Ufern. Das Boot gleitet lautlos, und selbst empfindliche Arten wie Reiher oder Eisvogel lassen engere Distanzen zu. Sporenkiebitz sind ohnehin relativ robust, aber die Bootsfahrt erlaubt es, in Ruhephasen die Voegel ohne Eile ueber laengere Zeitspannen zu beobachten — eine Qualitaet, die von einer Fahrzeugsafari schwer zu erreichen ist.
               </p>
-
-              <figure className="my-8">
-                <img
-                  src="https://eqlnmpmfhxdllkuetury.supabase.co/storage/v1/object/public/thumbnails/uganda_1782125542350_50o7.jpg"
-                  alt="Feuchtgebiet im Queen Elizabeth Nationalpark, Uganda — Foto: Mark Suer"
-                  className="w-full rounded-xl object-cover max-h-80"
-                />
-                <figcaption className="text-xs text-gray-500 mt-2">
-                  Queen Elizabeth Nationalpark, Uganda — typischer Lebensraum des Sporenkiebitz. Foto: Mark Suer
-                </figcaption>
-              </figure>
 
               <h3 className="font-display text-xl font-semibold text-gray-800 mt-6 mb-3">Begleitarten am Kazinga-Kanal</h3>
               <p>
