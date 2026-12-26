@@ -1017,17 +1017,17 @@ export const standalonePages = {
     title: 'Datenschutzerklaerung',
     h1: 'Datenschutzerklaerung',
     subtitle: 'Informationen zur Verarbeitung personenbezogener Daten gemaess DSGVO',
-    metaDescription: 'Datenschutzerklaerung Reiseziel-Uganda.de: Hope on the Road gGmbH, Fuchsweg 5, 21529 Kroeppelshagen-Fahrendorf. Kein Tracking, keine Analyse-Tools.',
+    metaDescription: 'Datenschutzerklaerung Reiseziel-Uganda.de: Hope on the Road gGmbH, Fuchsweg 5, 21529 Kroeppelshagen-Fahrendorf. Google Analytics nur mit Einwilligung.',
     breadcrumbs: [{ label: 'Datenschutz' }],
     publishedTime: '2025-01-15',
-    modifiedTime: '2026-06-30',
-    kurzantwort: 'Reiseziel-Uganda.de wird betrieben von Hope on the Road gGmbH. Diese Website verwendet kein Tracking, keine Analyse-Tools und keine Werbecookies. Es werden lediglich technisch notwendige Verbindungen zu Netlify (Hosting), Google Fonts (Schriftarten) und Supabase (Bildhosting) hergestellt.',
+    modifiedTime: '2026-12-26',
+    kurzantwort: 'Reiseziel-Uganda.de wird betrieben von Hope on the Road gGmbH. Besuche werden nur mit Ihrer Einwilligung mit Google Analytics 4 gemessen. Werbecookies gibt es nicht. Ausserdem bestehen Verbindungen zu Netlify (Hosting), Google Fonts (Schriftarten) und Supabase (Bildhosting).',
     fakten: [
       { label: 'Verantwortliche Stelle', value: 'Hope on the Road gGmbH, Mark Suer' },
       { label: 'Kontakt', value: 'suer@hope-on-the-road.de' },
-      { label: 'Tracking', value: 'Keines' },
-      { label: 'Cookies', value: 'Nur technisch notwendige (Hoster)' },
-      { label: 'Externe Dienste', value: 'Netlify, Google Fonts, Supabase' },
+      { label: 'Tracking', value: 'Google Analytics 4, nur mit Einwilligung' },
+      { label: 'Cookies', value: 'Technisch notwendige (Hoster), Analyse nur mit Einwilligung' },
+      { label: 'Externe Dienste', value: 'Netlify, Google Fonts, Supabase, Google Analytics (mit Einwilligung)' },
       { label: 'Aufsichtsbehoerde', value: 'ULD Schleswig-Holstein' },
     ],
     sections: [
@@ -1046,7 +1046,7 @@ export const standalonePages = {
       {
         id: 'datenerfassung',
         title: 'Datenerfassung auf dieser Website',
-        content: 'Kein Tracking und keine Analyse-Tools:\n\nReiseziel-Uganda.de verwendet keinerlei Web-Analytics-Dienste (wie Google Analytics, Matomo oder aehnliche), keine Werbe-Cookies und keine Tools zur Erstellung von Nutzerprofilen. Sie koennen diese Website anonym und ohne Verhaltenstracking besuchen.\n\nCookies:\n\nDiese Website selbst setzt keine Cookies. Unser Hosting-Anbieter Netlify kann im Rahmen des Betriebs technisch notwendige Cookies setzen. Diese dienen ausschliesslich dem einwandfreien Betrieb der Website und nicht der Nachverfolgung von Nutzern.\n\nServer-Log-Dateien:\n\nDer Betreiber dieser Website erhebt und speichert automatisch Informationen in sogenannten Server-Log-Dateien, die Ihr Browser automatisch uebermittelt. Dies sind:\n- Browsertyp und Browserversion\n- Verwendetes Betriebssystem\n- Referrer-URL (zuvor besuchte Website)\n- Hostname des zugreifenden Rechners\n- Uhrzeit der Serveranfrage\n- IP-Adresse\n\nDiese Daten werden nicht mit anderen Datenquellen zusammengefuehrt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am stoerungsfreien Betrieb der Website). Die Daten werden nach 30 Tagen automatisch geloescht.\n\nKontaktanfragen:\n\nDiese Website verfuegt ueber kein Kontaktformular. Wenn Sie uns per E-Mail kontaktieren, wird Ihre Anfrage inklusive aller angegebenen personenbezogenen Daten zum Zweck der Bearbeitung Ihrer Anfrage bei uns gespeichert. Diese Daten werden nicht ohne Ihre Einwilligung weitergegeben. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO.',
+        content: 'Google Analytics 4 (nur mit Einwilligung):\n\nDiese Website nutzt Google Analytics 4, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, um Besuche zu messen. Google Analytics wird erst geladen, wenn Sie im Banner auf "Erlauben" klicken. Ohne Ihre Einwilligung und nach "Ablehnen" werden keine Daten an Google Analytics uebertragen.\n\nVerarbeitet werden unter anderem aufgerufene Seiten, Zeitpunkt, Herkunftsseite, Geraete- und Browserangaben und ein ungefaehrer Standort. Dabei werden die Cookies _ga und _ga_* gesetzt (Speicherdauer bis zu 2 Jahre). Ereignisdaten werden in Google Analytics nach hoechstens 14 Monaten geloescht. Daten koennen in die USA uebertragen werden (EU-US Data Privacy Framework bzw. Standardvertragsklauseln).\n\nRechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie koennen sie jederzeit mit Wirkung fuer die Zukunft ueber "Cookie-Einstellungen" am Seitenende widerrufen. Ihre Entscheidung wird fuer 12 Monate in Ihrem Browser gespeichert (Local Storage).\n\nCookies:\n\nWerbe-Cookies setzen wir nicht. Unser Hosting-Anbieter Netlify kann im Rahmen des Betriebs technisch notwendige Cookies setzen.\n\nServer-Log-Dateien:\n\nDer Betreiber dieser Website erhebt und speichert automatisch Informationen in sogenannten Server-Log-Dateien, die Ihr Browser automatisch uebermittelt. Dies sind:\n- Browsertyp und Browserversion\n- Verwendetes Betriebssystem\n- Referrer-URL (zuvor besuchte Website)\n- Hostname des zugreifenden Rechners\n- Uhrzeit der Serveranfrage\n- IP-Adresse\n\nDiese Daten werden nicht mit anderen Datenquellen zusammengefuehrt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am stoerungsfreien Betrieb der Website). Die Daten werden nach 30 Tagen automatisch geloescht.\n\nKontaktanfragen:\n\nDiese Website verfuegt ueber kein Kontaktformular. Wenn Sie uns per E-Mail kontaktieren, wird Ihre Anfrage inklusive aller angegebenen personenbezogenen Daten zum Zweck der Bearbeitung Ihrer Anfrage bei uns gespeichert. Diese Daten werden nicht ohne Ihre Einwilligung weitergegeben. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO.',
         showPhotos: false,
       },
       {
